@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Análisis Climático CeMCAQ y Smart Cities">
+  <rect width="400" height="260" fill="#0d151d"/>
+  <!-- Pollutant Bars -->
+  <g transform="translate(40,42)" font-family="monospace" text-anchor="middle">
+    <rect x="12" y="42" width="28" height="92" rx="3" fill="#ff4b4b"/>
+    <text x="26" y="150" fill="#cbd5e1" font-size="10">PM10</text>
+    <rect x="56" y="24" width="28" height="110" rx="3" fill="#f97316"/>
+    <text x="70" y="150" fill="#cbd5e1" font-size="10">PM2.5</text>
+    <rect x="100" y="58" width="28" height="76" rx="3" fill="#eab308"/>
+    <text x="114" y="150" fill="#cbd5e1" font-size="10">O3</text>
+    <rect x="144" y="72" width="28" height="62" rx="3" fill="#38bdf8"/>
+    <text x="158" y="150" fill="#cbd5e1" font-size="10">NO2</text>
+    <rect x="188" y="88" width="28" height="46" rx="3" fill="#22c55e"/>
+    <text x="202" y="150" fill="#cbd5e1" font-size="10">SO2</text>
+    <rect x="232" y="64" width="28" height="70" rx="3" fill="#a855f7"/>
+    <text x="246" y="150" fill="#cbd5e1" font-size="10">CO</text>
+  </g>
+  <!-- Station Count -->
+  <rect x="308" y="54" width="66" height="106" rx="8" fill="#162230" stroke="#38bdf8"/>
+  <text x="341" y="96" text-anchor="middle" fill="#38bdf8" font-family="monospace" font-size="26" font-weight="bold">6</text>
+  <text x="341" y="118" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="9">ESTACIONES</text>
+  <text x="341" y="134" text-anchor="middle" fill="#22c55e" font-family="monospace" font-size="9">CeMCAQ</text>
+  <rect x="28" y="204" width="344" height="32" rx="6" fill="#080d12" stroke="#334155"/>
+  <text x="200" y="225" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="bold">CIENCIA DE DATOS · CLIMA &amp; SMART CITIES</text>
+</svg>

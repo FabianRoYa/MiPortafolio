@@ -1,50 +1,76 @@
-window.onload = function(){
-    var barraCarga = document.getElementById('barra-carga');
-    
-    barraCarga.style.visibility = 'hidden';
-    barraCarga.style.display = 'none';
-}
-$('document').ready(function(){
-    //ANIMACIÓN DE "REVELACIÓN" DE TEXTO.
+$(function () {
+    // Animación de revelado en el subtítulo profesional
+    if (typeof baffle === 'function') {
+        const profesion = baffle('.profesion');
+        profesion.set({
+            characters: '█▓▓ ░░>██ ▓█▓>▓ ▓<█ ░<▒░▓ █░<█ █▒> ▓░▓< ▒▓░░',
+            speed: 90
+        });
+        profesion.start();
+        profesion.reveal(3000);
+    }
 
-    /* Guardo en la variable "profesion" la etiqueta que contiene el texto 
-    al cual quiero aplicar el efecto de revelado.*/
-    const profesion = baffle(".profesion");
+    // Animación de escritura tipo terminal en la sección "Sobre mí"
+    if ($.fn.t && $('#tagline').length) {
+        $('#tagline').t({
+            beep: false,
+            speed: 30,
+            caret: '<span style="color:hotpink;">•</span>'
+        });
+    }
 
-    /* Le asigno a la variable profesión (que contiene el texto que quiero animar) los caracteres a utilizar para 
-    la animación del texto revelado (puedes utilizar cualquier tipo de carácteres). También asigno la velocidad que tendrá el efecto de las letras*/
-    profesion.set({
-        characters: '█▓▓ ░░>██ ▓█▓>▓ ▓<█ ░<▒░▓ █░<█ █▒> ▓░▓< ▒▓░░',
-        speed: 90
-    });
+    // Filtrado de proyectos por categoría
+    const $botonesFiltro = $('.filtro-btn');
+    const $proyectos = $('.proyecto');
+    const $contador = $('#proyectos-contador');
 
-    // Ejecuto el inicio de la animacion.
-    profesion.start();
-    // Establezco la duración que tendrá la animación antes de revelar el texto.
-    profesion.reveal(3000);
+    if ($botonesFiltro.length && $proyectos.length) {
+        $botonesFiltro.on('click', function () {
+            const categoria = $(this).data('filter');
 
-    var boton = document.getElementById('boton');
-        
-    $('#tagline').t({
-        beep:false,
-        caret:'<span style="color:hotpink;">•</span>',
-        typing:function(elm,chr){
-        if(chr.match(/\-trigger/))
-            $('#pow-txt').show().delay(500).fadeOut(0);
-        }
-    });
+            $botonesFiltro.removeClass('activo').attr('aria-pressed', 'false');
+            $(this).addClass('activo').attr('aria-pressed', 'true');
 
-    $('#boton-arriba').click(function(){
+            let visibles = 0;
+            $proyectos.each(function () {
+                const $card = $(this);
+                const catCard = $card.data('category');
+                const mostrar = categoria === 'todos' || catCard === categoria;
+
+                $card.toggleClass('oculto', !mostrar);
+                if (!mostrar) {
+                    $card.find('.toggle-proyecto').prop('checked', false);
+                } else {
+                    visibles++;
+                }
+            });
+
+            if ($contador.length) {
+                const esIngles = document.documentElement.lang === 'en';
+                $contador.text(
+                    esIngles
+                        ? 'Showing ' + visibles + ' of ' + $proyectos.length + ' projects'
+                        : 'Mostrando ' + visibles + ' de ' + $proyectos.length + ' proyectos'
+                );
+            }
+        });
+    }
+
+    // Botón volver arriba
+    const $botonArriba = $('#boton-arriba');
+    $botonArriba.hide();
+
+    $botonArriba.on('click', function () {
         $('body, html').animate({
-          scrollTop: '0px'
+            scrollTop: '0px'
         }, 300);
-      });
-   
-    $(window).scroll(function(){
-      if( $(this).scrollTop() > 0 ){
-        $('#boton-arriba').slideDown(300);
-      } else {
-        $('#boton-arriba').slideUp(300);
-      }
+    });
+
+    $(window).on('scroll', function () {
+        if ($(this).scrollTop() > 200) {
+            $botonArriba.fadeIn(250);
+        } else {
+            $botonArriba.fadeOut(250);
+        }
     });
 });

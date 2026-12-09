@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Red Logística Inteligente IoT y Cadena de Frío">
+  <rect width="400" height="260" fill="#0f1518"/>
+  <!-- Supply chain route + cold chain KPI -->
+  <path d="M58 134 C112 68, 174 68, 224 128 S298 158, 342 74" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="6 4"/>
+  <circle cx="58" cy="134" r="10" fill="#ff4b4b"/>
+  <circle cx="204" cy="108" r="10" fill="#fbbf24"/>
+  <circle cx="342" cy="74" r="10" fill="#22c55e"/>
+  <g font-family="monospace" text-anchor="middle">
+    <text x="58" y="162" fill="#cbd5e1" font-size="10">CEDIS</text>
+    <text x="204" y="138" fill="#fbbf24" font-size="10">RFID + IoT</text>
+    <text x="342" y="54" fill="#22c55e" font-size="10">MIA / SFO</text>
+    <rect x="252" y="128" width="114" height="48" rx="6" fill="#172229" stroke="#334155"/>
+    <text x="309" y="148" fill="#22c55e" font-size="13" font-weight="bold">+20% Margen</text>
+    <text x="309" y="166" fill="#94a3b8" font-size="10">KPIs · OTIF</text>
+  </g>
+  <rect x="28" y="204" width="344" height="32" rx="6" fill="#080c0f" stroke="#334155"/>
+  <text x="200" y="225" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="bold">LOGÍSTICA INTELIGENTE · IoT / RFID</text>
+</svg>

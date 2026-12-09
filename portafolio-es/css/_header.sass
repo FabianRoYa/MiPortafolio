@@ -1,58 +1,75 @@
 @import 'variables'
 @import 'mixins'
-@import 'mediaqueries'
 
 .menu
     margin-top: 2rem
-    padding: .5rem
-    background: rgba(#000, .5)
+    padding: .5rem 1rem
+    background: rgba(#000, .75)
+    backdrop-filter: blur(6px)
     border-top: 0.1rem solid rgba(#565656, .5)
     border-bottom: 0.1rem solid rgba(#565656, .5)
     position: sticky
-    z-index: 11
+    z-index: 15
     top: 0
     display: grid
-    grid-template-columns: 10% auto
+    grid-template-columns: auto 1fr auto
+    align-items: center
+    gap: .75rem
     .foto
-        width: 100%
-        height: 100%
         display: flex
         align-items: center
-        text-align: center
         img
             width: 2.5rem
+            height: 2.5rem
+            object-fit: cover
             border-radius: 50%
-            margin-right: 1.25rem
     .contenedor-menu
         width: 100%
         height: 100%
         display: flex
+        flex-wrap: wrap
         align-items: center
         justify-content: space-around
+        gap: .4rem .85rem
         padding: 0
         a
             text-align: center
             text-decoration: none
             color: $blanco
-            font-size: .9rem
+            font-size: .88rem
             line-height: 1rem
             text-transform: uppercase
+            transition: color .2s ease
             &:hover
                 color: $rojo
     .idiomas
-        display: none
-        grid-template-columns: repeat(auto-fit, minmax(1.5625rem, 1fr))
+        display: flex
         align-items: center
-        text-align: center
-        img.active
-            opacity: .5
-        img
-            width: 1.5rem
+        gap: .25rem
+        background: rgba(255, 255, 255, 0.08)
+        border: 1px solid rgba(255, 255, 255, 0.2)
+        border-radius: 999px
+        padding: .2rem
+        .lang-btn
+            display: inline-block
+            text-decoration: none
+            color: #d1d5db
+            font-size: .78rem
+            font-weight: 600
+            letter-spacing: .04em
+            padding: .25rem .55rem
+            border-radius: 999px
+            transition: background .2s ease, color .2s ease
             &:hover
-                opacity: .5
+                color: $blanco
+                background: rgba(255, 255, 255, 0.15)
+            &.active
+                background: $rojo
+                color: $blanco
 
 .header
-    height: 30rem
+    min-height: 30rem
+    padding: 3rem 0
     width: 100%
     .contenedor-header
         height: 100%
@@ -60,13 +77,15 @@
         flex-direction: column
         justify-content: center
         align-items: center
+        padding: 0 1rem
         .nombre
-            font-size: 1.8rem       
+            font-size: 1.8rem
             letter-spacing: .2rem
             font-family: "Indie Flower", sans-serif
             font-weight: bold
+            text-align: center
             .fade-in
-                animation: fadeIn 3s
+                animation: fadeIn 2.5s
                 @keyframes fadeIn
                     0%
                         opacity: 0
@@ -75,12 +94,47 @@
                     100%
                         opacity: 1
         h2
-            width: 14.75rem
+            width: 90%
+            max-width: 28rem
+            margin-top: .75rem
             text-align: center
             font-family: "Indie Flower", sans-serif
             letter-spacing: .1rem
-            font-size: 1.2rem       
+            font-size: 1.2rem
+        .header-cta
+            display: flex
+            flex-wrap: wrap
+            justify-content: center
+            gap: 1rem
+            margin-top: 2rem
+            a
+                display: inline-flex
+                align-items: center
+                gap: .5rem
+                text-decoration: none
+                font-family: $fuente_principal
+                font-size: 1rem
+                letter-spacing: .05em
+                text-transform: uppercase
+                padding: .7rem 1.4rem
+                border-radius: 999px
+                transition: transform .2s ease, background .2s ease, border-color .2s ease
+                &:hover
+                    transform: translateY(-2px)
+            .btn-cta-primary
+                background: $rojo
+                color: $blanco
+                border: 1.5px solid #ff4b4b
+                &:hover
+                    background: #e01215
+            .btn-cta-secondary
+                background: rgba(0, 0, 0, 0.55)
+                color: $blanco
+                border: 1.5px solid rgba(255, 255, 255, 0.75)
+                &:hover
+                    background: rgba(255, 255, 255, 0.12)
+                    border-color: $blanco
         blockquote
             line-height: 1.5
-            font-style: italic  
+            font-style: italic
             color: #9AA1A9

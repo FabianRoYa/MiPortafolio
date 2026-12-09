@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Gestión Ágil de Proyectos MIGSO-PCUBED">
+  <rect width="400" height="260" fill="#121218"/>
+  <!-- Gantt Chart -->
+  <g transform="translate(36,42)" font-family="monospace">
+    <line x1="0" y1="0" x2="0" y2="132" stroke="#475569" stroke-width="2"/>
+    <line x1="0" y1="132" x2="328" y2="132" stroke="#475569" stroke-width="2"/>
+    <rect x="18" y="12" width="110" height="18" rx="4" fill="#ff4b4b"/>
+    <text x="138" y="25" fill="#cbd5e1" font-size="10">WBS &amp; Charter</text>
+    <rect x="78" y="42" width="130" height="18" rx="4" fill="#38bdf8"/>
+    <text x="218" y="55" fill="#cbd5e1" font-size="10">Recursos A/B/C</text>
+    <rect x="138" y="72" width="120" height="18" rx="4" fill="#22c55e"/>
+    <text x="266" y="85" fill="#cbd5e1" font-size="10">Riesgos</text>
+    <rect x="208" y="102" width="104" height="18" rx="4" fill="#fbbf24"/>
+    <text x="140" y="115" fill="#cbd5e1" font-size="10">Handover</text>
+  </g>
+  <rect x="28" y="204" width="344" height="32" rx="6" fill="#09090d" stroke="#334155"/>
+  <text x="200" y="225" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="bold">GESTIÓN ÁGIL · MIGSO-PCUBED</text>
+</svg>

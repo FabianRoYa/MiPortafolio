@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Bioinformática y Filogenética SARS-CoV-2">
+  <rect width="400" height="260" fill="#0d161b"/>
+  <!-- DNA / RNA double helix -->
+  <g transform="translate(44,36)" fill="none" stroke-width="2.5">
+    <path d="M12 10 C60 40, 12 80, 60 110 C12 140, 60 160, 12 160" stroke="#38bdf8"/>
+    <path d="M60 10 C12 40, 60 80, 12 110 C60 140, 12 160, 60 160" stroke="#ff4b4b"/>
+    <line x1="22" y1="30" x2="50" y2="30" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="22" y1="60" x2="50" y2="60" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="22" y1="90" x2="50" y2="90" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="22" y1="120" x2="50" y2="120" stroke="#94a3b8" stroke-width="1.5"/>
+  </g>
+  <!-- Phylogenetic Tree -->
+  <g transform="translate(152,46)" stroke="#22c55e" stroke-width="2" fill="none" font-family="monospace" font-size="11">
+    <path d="M10 68 H64 M64 26 V110 M64 26 H120 M64 110 H120 M120 12 V42 M120 12 H182 M120 42 H182 M120 94 V126 M120 94 H182 M120 126 H182"/>
+    <circle cx="184" cy="12" r="4" fill="#ff4b4b" stroke="none"/>
+    <circle cx="184" cy="42" r="4" fill="#38bdf8" stroke="none"/>
+    <circle cx="184" cy="94" r="4" fill="#22c55e" stroke="none"/>
+    <circle cx="184" cy="126" r="4" fill="#fbbf24" stroke="none"/>
+    <text x="195" y="16" fill="#cbd5e1">RNA-A</text>
+    <text x="195" y="46" fill="#cbd5e1">RNA-B</text>
+    <text x="195" y="98" fill="#cbd5e1">VAR-1</text>
+    <text x="195" y="130" fill="#cbd5e1">VAR-2</text>
+  </g>
+  <rect x="28" y="204" width="344" height="32" rx="6" fill="#080f12" stroke="#334155"/>
+  <text x="200" y="225" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="bold">R BIOINFORMÁTICA · GENÓMICA SARS-CoV-2</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Modelos Predictivos ML Propensión Bancaria Kaggle">
+  <rect width="400" height="260" fill="#10121b"/>
+  <!-- Decision Tree diagram -->
+  <g stroke="#64748b" stroke-width="2">
+    <line x1="120" y1="54" x2="72" y2="104"/>
+    <line x1="120" y1="54" x2="168" y2="104"/>
+    <line x1="72" y1="104" x2="46" y2="152"/>
+    <line x1="72" y1="104" x2="98" y2="152"/>
+    <line x1="168" y1="104" x2="144" y2="152"/>
+    <line x1="168" y1="104" x2="192" y2="152"/>
+  </g>
+  <circle cx="120" cy="54" r="13" fill="#ff4b4b"/>
+  <circle cx="72" cy="104" r="11" fill="#38bdf8"/>
+  <circle cx="168" cy="104" r="11" fill="#38bdf8"/>
+  <circle cx="46" cy="152" r="9" fill="#22c55e"/>
+  <circle cx="98" cy="152" r="9" fill="#f59e0b"/>
+  <circle cx="144" cy="152" r="9" fill="#22c55e"/>
+  <circle cx="192" cy="152" r="9" fill="#f59e0b"/>
+  <!-- Metrics panel -->
+  <g transform="translate(230,38)" font-family="monospace">
+    <rect width="140" height="136" rx="8" fill="#181c2b" stroke="#334155"/>
+    <text x="70" y="28" text-anchor="middle" fill="#94a3b8" font-size="11">RANDOM FOREST</text>
+    <text x="70" y="64" text-anchor="middle" fill="#22c55e" font-size="30" font-weight="bold">87%</text>
+    <text x="70" y="84" text-anchor="middle" fill="#cbd5e1" font-size="10">Efectividad ML</text>
+    <line x1="18" y1="98" x2="122" y2="98" stroke="#334155"/>
+    <text x="70" y="118" text-anchor="middle" fill="#38bdf8" font-size="11">LogReg: 82%</text>
+  </g>
+  <rect x="28" y="204" width="344" height="32" rx="6" fill="#090b12" stroke="#334155"/>
+  <text x="200" y="225" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="bold">MACHINE LEARNING · KAGGLE BENCHMARK</text>
+</svg>

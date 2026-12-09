@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Plataforma de Streaming en POO">
+  <rect width="400" height="260" fill="#13111c"/>
+  <!-- UML Class boxes -->
+  <g font-family="monospace" text-anchor="middle">
+    <rect x="136" y="28" width="128" height="44" rx="5" fill="#1e1b2e" stroke="#ff4b4b" stroke-width="2"/>
+    <text x="200" y="48" fill="#ff4b4b" font-size="12" font-weight="bold">&lt;&lt;Video&gt;&gt;</text>
+    <text x="200" y="64" fill="#cbd5e1" font-size="10">+reproducir()</text>
+    <path d="M200 72 V98 M102 98 H298 M102 98 V116 M298 98 V116" stroke="#94a3b8" stroke-width="2" fill="none"/>
+    <rect x="40" y="116" width="124" height="48" rx="5" fill="#1e1b2e" stroke="#38bdf8" stroke-width="2"/>
+    <text x="102" y="136" fill="#38bdf8" font-size="12" font-weight="bold">Película</text>
+    <text x="102" y="154" fill="#cbd5e1" font-size="10">Polimorfismo</text>
+    <rect x="236" y="116" width="124" height="48" rx="5" fill="#1e1b2e" stroke="#22c55e" stroke-width="2"/>
+    <text x="298" y="136" fill="#22c55e" font-size="12" font-weight="bold">Serie / Ep</text>
+    <text x="298" y="154" fill="#cbd5e1" font-size="10">Operadores +</text>
+  </g>
+  <rect x="28" y="204" width="344" height="32" rx="6" fill="#0a0910" stroke="#334155"/>
+  <text x="200" y="225" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="bold">C++ POO · ARQUITECTURA UML STREAMING</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Monitoreo Agroclimático IoT">
+  <rect width="400" height="260" fill="#0d1614"/>
+  <!-- Pipeline nodes: ESP8266 -> n8n -> MySQL -->
+  <g font-family="monospace" text-anchor="middle">
+    <rect x="26" y="54" width="96" height="64" rx="8" fill="#132520" stroke="#22c55e" stroke-width="2"/>
+    <text x="74" y="82" fill="#22c55e" font-size="13" font-weight="bold">ESP8266</text>
+    <text x="74" y="102" fill="#cbd5e1" font-size="10">Temp / Suelo</text>
+
+    <path d="M124 86 H150" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="4 3"/>
+
+    <rect x="152" y="54" width="96" height="64" rx="8" fill="#1f1721" stroke="#ff4b4b" stroke-width="2"/>
+    <text x="200" y="82" fill="#ff4b4b" font-size="14" font-weight="bold">n8n</text>
+    <text x="200" y="102" fill="#cbd5e1" font-size="10">Orquestador</text>
+
+    <path d="M250 86 H276" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="4 3"/>
+
+    <rect x="278" y="54" width="96" height="64" rx="8" fill="#131f2e" stroke="#38bdf8" stroke-width="2"/>
+    <text x="326" y="82" fill="#38bdf8" font-size="13" font-weight="bold">MySQL</text>
+    <text x="326" y="102" fill="#cbd5e1" font-size="10">Series Tiempo</text>
+  </g>
+  <!-- Telemetry chart -->
+  <path d="M40 168 L90 152 L145 162 L200 138 L255 148 L310 132 L360 144" fill="none" stroke="#22c55e" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="200" cy="138" r="4" fill="#ff4b4b"/>
+  <circle cx="310" cy="132" r="4" fill="#38bdf8"/>
+  <rect x="28" y="204" width="344" height="32" rx="6" fill="#090f0d" stroke="#2d4a40"/>
+  <text x="200" y="225" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="bold">IoT AGROCLIMÁTICO · TELEMETRÍA WEB</text>
+</svg>

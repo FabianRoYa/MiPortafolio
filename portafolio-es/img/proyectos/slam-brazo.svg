@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="SLAM, Nav2 y Brazo Robótico 6-DOF">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1219"/>
+      <stop offset="100%" stop-color="#1a1f2c"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="260" fill="url(#bg)"/>
+  <rect width="400" height="260" fill="url(#grid)"/>
+  <!-- Maze & SLAM map -->
+  <g stroke="#38bdf8" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <rect x="34" y="38" width="144" height="144" rx="6" stroke="#475569"/>
+    <path d="M34 86 H110 M138 38 V108 H82 M64 138 H148 V182"/>
+    <path d="M52 166 C65 130, 95 124, 108 98 S142 68, 160 56" stroke="#ff4b4b" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <circle cx="52" cy="166" r="6" fill="#ff4b4b" stroke="none"/>
+    <circle cx="160" cy="56" r="5" fill="#22c55e" stroke="none"/>
+  </g>
+  <!-- LiDAR rays -->
+  <g stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2">
+    <line x1="52" y1="166" x2="90" y2="142"/>
+    <line x1="52" y1="166" x2="66" y2="118"/>
+    <line x1="52" y1="166" x2="112" y2="156"/>
+  </g>
+  <!-- 6-DOF Robotic Arm -->
+  <g transform="translate(220,42)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="44" y="128" width="64" height="14" rx="4" fill="#334155" stroke="#94a3b8" stroke-width="1.5"/>
+    <path d="M76 128 L56 82 L106 46 L132 62" stroke="#f8fafc" stroke-width="6"/>
+    <path d="M76 128 L56 82 L106 46 L132 62" stroke="#ff4b4b" stroke-width="2"/>
+    <circle cx="76" cy="126" r="7" fill="#ff4b4b"/>
+    <circle cx="56" cy="82" r="7" fill="#38bdf8"/>
+    <circle cx="106" cy="46" r="6" fill="#38bdf8"/>
+    <path d="M132 54 L144 48 M132 70 L144 76" stroke="#cbd5e1" stroke-width="3"/>
+  </g>
+  <rect x="28" y="204" width="344" height="32" rx="6" fill="#090b10" fill-opacity="0.85" stroke="#334155"/>
+  <text x="200" y="225" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="bold">ROS 2 · SLAM / Nav2 · EKF · 6-DOF HMI</text>
+</svg>

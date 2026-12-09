@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Redes Corporativas Seguras Cisco">
+  <rect width="400" height="260" fill="#0d141c"/>
+  <!-- WAN Topology -->
+  <g stroke="#38bdf8" stroke-width="2">
+    <line x1="200" y1="68" x2="86" y2="136"/>
+    <line x1="200" y1="68" x2="200" y2="146"/>
+    <line x1="200" y1="68" x2="314" y2="136"/>
+    <line x1="86" y1="136" x2="200" y2="146" stroke-dasharray="4 4"/>
+    <line x1="200" y1="146" x2="314" y2="136" stroke-dasharray="4 4"/>
+  </g>
+  <g font-family="monospace" text-anchor="middle">
+    <rect x="148" y="34" width="104" height="42" rx="8" fill="#172536" stroke="#ff4b4b" stroke-width="2.2"/>
+    <text x="200" y="59" fill="#f8fafc" font-size="12" font-weight="bold">HQ CDMX</text>
+    <rect x="38" y="122" width="96" height="42" rx="6" fill="#172536" stroke="#38bdf8" stroke-width="2"/>
+    <text x="86" y="147" fill="#cbd5e1" font-size="11">VLANs / ACL</text>
+    <rect x="152" y="132" width="96" height="42" rx="6" fill="#172536" stroke="#22c55e" stroke-width="2"/>
+    <text x="200" y="157" fill="#cbd5e1" font-size="11">9 SITIOS</text>
+    <rect x="266" y="122" width="96" height="42" rx="6" fill="#172536" stroke="#38bdf8" stroke-width="2"/>
+    <text x="314" y="147" fill="#cbd5e1" font-size="11">IPv4 / IPv6</text>
+  </g>
+  <rect x="28" y="204" width="344" height="32" rx="6" fill="#080d12" stroke="#334155"/>
+  <text x="200" y="225" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="bold">CISCO REDES SEGURAS · WAN / LAN</text>
+</svg>

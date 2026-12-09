@@ -3,206 +3,328 @@
 
 .main
     .sobre-mi
-        min-height: 100vh
-        padding: 3rem 0
+        padding: 4.5rem 0
         background: $blanco
         color: $negro
         margin-bottom: 3rem
         .contenedor-sobre-mi
             .texto
-                padding: 1.5rem 0
+                padding: 2rem 0
                 background: #101010
-                color: red
+                color: #ff4b4b
                 font-family: monospace, Arial
-                width: 70%
+                width: 88%
+                max-width: 56rem
                 min-height: 27.5rem
                 margin: 0 auto
                 border-radius: 0.625rem
-                #pow-txt
-                    display: none
-                    color: #e3e3e3
-                    font-weight: 100
-                .direccion
-                    margin-bottom: 1rem
-                #pow-txt
-                    margin-bottom: 1rem
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2)
                 .descripcion
-                    color: grey
-                    font-weight: 100
-                    line-height: 1.5
+                    color: #e4e4e7
+                    font-weight: 400
+                    line-height: 1.65
+                    font-size: 1rem
                 p
                     width: 90%
                     margin: 0 auto
-    .proyectos
-    padding: 3rem 0
-    margin-bottom: 3rem
 
-    .contenedor-proyectos
-        display: flex !important
-        flex-wrap: wrap
-        justify-content: center
-        gap: 2rem 
-        max-width: 1140px 
-        margin: 0 auto
-
-        .proyecto
-            margin: 0
-            width: 250px
-            height: 350px /* Volvemos a fijar la altura para que la animación calce perfecta */
+    .resumen-perfil
+        padding: 3.5rem 0 1.5rem 0
+        .titulo
+            margin-bottom: 2.25rem
+        .contenedor-resumen
+            display: grid
+            grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr))
+            gap: 1.5rem
+            max-width: 1160px
+            margin: 0 auto
+            padding: 0 0.75rem
+        .resumen-card
+            background: rgba(17, 24, 39, 0.88)
+            border: 1px solid rgba(255, 255, 255, 0.14)
+            border-top: 3px solid $rojo
+            border-radius: 0.6rem
+            padding: 1.4rem 1.25rem
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35)
             display: flex
             flex-direction: column
-            flex-shrink: 0
-            position: relative /* Requerido para posicionar el botón y los detalles absolutos */
-            overflow: hidden /* Esconde la descripción larga mientras no esté activa */
-            border: 0.125rem solid #969a97
-
-            /* El checkbox real estará oculto pero encima del botón '+' para registrar los clics */
-            .toggle-proyecto
-                position: absolute
-                top: 10px
-                right: 10px
-                width: 30px
-                height: 30px
-                opacity: 0
-                z-index: 12
-                cursor: pointer
-
-            /* El botón '+' visual */
-            .cambio
-                position: absolute
-                top: 10px
-                right: 10px
-                width: 30px
-                height: 30px
-                background: #ff4b4b /* Puedes cambiarlo por tu variable de color rojo */
-                color: #ffffff
-                border-radius: 50%
+            gap: 0.55rem
+            transition: transform 0.2s ease, border-color 0.2s ease
+            &:hover
+                transform: translateY(-3px)
+                border-color: rgba(255, 75, 75, 0.6)
+            .resumen-icono
+                width: 2.6rem
+                height: 2.6rem
+                border-radius: 0.5rem
+                background: rgba(201, 12, 15, 0.18)
+                color: #ff4b4b
                 display: flex
                 align-items: center
                 justify-content: center
                 font-size: 1.2rem
-                font-weight: bold
-                z-index: 11
-                transition: transform 0.3s ease, background 0.3s ease
+                margin-bottom: 0.25rem
+            .resumen-etiqueta
+                font-size: 0.78rem
+                text-transform: uppercase
+                letter-spacing: 0.08em
+                color: #9ca3af
+            h3
+                font-size: 1.2rem
+                color: $blanco
+                font-weight: 500
+                line-height: 1.25
+            p
+                font-size: 0.92rem
+                color: #d1d5db
+                line-height: 1.5
+                font-weight: 300
 
-            /* CUANDO EL CHECKBOX SE ACTIVA: Giramos el '+' para convertirlo en una 'X' */
-            .toggle-proyecto:checked ~ .cambio
-                transform: rotate(135deg)
-                background: #333333
+    .proyectos
+        padding: 3.5rem 0
+        margin-bottom: 3rem
 
-            .foto
-                img
-                    width: 100%
-                    height: 11.25rem
-                    vertical-align: top
-                    object-fit: cover
+        .titulo
+            margin-bottom: 2rem
 
-            .info
-                padding: 1rem .5rem
-                flex: 1
+        .filtros-proyectos
+            display: flex
+            flex-wrap: wrap
+            justify-content: center
+            gap: 0.65rem
+            max-width: 1140px
+            margin: 0 auto 1.25rem auto
+            padding: 0 1rem
+
+            .filtro-btn
+                background: rgba(255, 255, 255, 0.08)
+                color: $blanco
+                border: 1px solid rgba(255, 255, 255, 0.25)
+                padding: 0.45rem 1rem
+                border-radius: 999px
+                font-family: $fuente_principal
+                font-size: 0.95rem
+                letter-spacing: 0.03em
+                cursor: pointer
+                transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease
+
+                &:hover
+                    background: rgba(201, 12, 15, 0.35)
+                    border-color: #ff4b4b
+
+                &.activo
+                    background: $rojo
+                    border-color: #ff4b4b
+                    color: $blanco
+
+        .proyectos-contador
+            text-align: center
+            font-size: 0.9rem
+            color: #d1d5db
+            margin: 0 auto 2rem auto
+            letter-spacing: 0.04em
+
+        .contenedor-proyectos
+            display: flex !important
+            flex-wrap: wrap
+            justify-content: center
+            gap: 1.75rem
+            max-width: 1160px
+            margin: 0 auto
+            padding: 0 0.75rem
+
+            .proyecto
+                margin: 0
+                width: 265px
+                height: 365px
+                display: flex
+                flex-direction: column
+                flex-shrink: 0
+                position: relative
+                overflow: hidden
+                border: 0.125rem solid #969a97
+                border-radius: 0.5rem
                 background: $blanco
-                color: $negro
-                display: flex
-                flex-direction: column
-                justify-content: space-between 
+                box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35)
 
-                h4
-                    text-align: left
-                    margin-bottom: 1rem 
-                    font-size: 1.3rem
-                    word-break: normal
+                &.oculto
+                    display: none
 
-                h5
-                    text-align: center
-                    margin-bottom: 0.5rem
-                    font-size: 1.1rem
-                    font-weight: normal
+                .toggle-proyecto
+                    position: absolute
+                    top: 10px
+                    right: 10px
+                    width: 30px
+                    height: 30px
+                    opacity: 0
+                    z-index: 12
+                    cursor: pointer
+                    margin: 0
 
-                p
-                    text-align: center
-                    font-size: .9rem
-                    font-weight: bold
-                    
-                    // Colores de tus tecnologías
-                    .html
-                        color: #854723
-                    .css
-                        color: #0571BA
-                    .javascript
-                        color: #958120
-                    .bootstrap
-                        color: #623F91
-                    .sass
-                        color: #CC6699
+                    &:focus-visible ~ .cambio
+                        outline: 2px solid #ffffff
+                        outline-offset: 2px
 
-            /* PANEL DE DETALLES: Inicialmente escondido abajo (-100%) */
-            .detalles-proyecto
-                position: absolute
-                bottom: -100% 
-                left: 0
-                width: 100%
-                height: 100%
-                background: rgba(255, 255, 255, 0.98) /* Fondo casi sólido para tapar la tarjeta */
-                color: #000000
-                padding: 1.5rem 1rem
-                box-sizing: border-box
-                display: flex
-                flex-direction: column
-                justify-content: space-between
-                z-index: 10
-                transition: bottom 0.4s cubic-bezier(0.25, 1, 0.5, 1) /* Transición suave de deslizamiento */
-
-                h4
-                    font-size: 1.2rem
-                    border-bottom: 2px solid #969a97
-                    padding-bottom: 5px
-                    margin-bottom: 0.5rem
-
-                .descripcion-larga
-                    font-size: 0.85rem
-                    line-height: 1.4
-                    font-weight: normal
-                    text-align: justify
-                    overflow-y: auto /* Si tu texto es gigantesco, permitirá hacer scroll interno */
-                    margin-bottom: 1rem
-
-                .btn-enlace
-                    display: block
-                    text-align: center
-                    background: #000000
+                .cambio
+                    position: absolute
+                    top: 10px
+                    right: 10px
+                    width: 30px
+                    height: 30px
+                    background: #ff4b4b
                     color: #ffffff
-                    padding: 0.5rem
-                    text-decoration: none
-                    font-size: 0.9rem
+                    border-radius: 50%
+                    display: flex
+                    align-items: center
+                    justify-content: center
+                    font-size: 1.2rem
                     font-weight: bold
-                    border-radius: 4px
-                    transition: background 0.2s
-                    
-                    &:hover
-                        background: #333333
+                    z-index: 11
+                    pointer-events: none
+                    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35)
+                    transition: transform 0.3s ease, background 0.3s ease
 
-            /* CUANDO EL CHECKBOX SE ACTIVA: Deslizamos el panel hacia arriba */
-            .toggle-proyecto:checked ~ .detalles-proyecto
-                bottom: 0
+                .toggle-proyecto:checked ~ .cambio
+                    transform: rotate(135deg)
+                    background: #27272a
+
+                .foto
+                    overflow: hidden
+                    background: #111827
+                    flex-shrink: 0
+                    img
+                        width: 100%
+                        height: 11.25rem
+                        display: block
+                        object-fit: cover
+
+                .info
+                    padding: 0.85rem 0.8rem
+                    flex: 1
+                    background: $blanco
+                    color: $negro
+                    display: flex
+                    flex-direction: column
+                    justify-content: space-between
+
+                    h4
+                        text-align: left
+                        margin-bottom: 0.5rem
+                        font-size: 1.12rem
+                        line-height: 1.22
+                        color: #111827
+                        word-break: normal
+
+                    .tech
+                        h5
+                            text-align: left
+                            margin-bottom: 0.4rem
+                            font-size: 0.78rem
+                            font-weight: 500
+                            text-transform: uppercase
+                            letter-spacing: 0.04em
+                            color: #6b7280
+
+                        .tech-tags
+                            display: flex
+                            flex-wrap: wrap
+                            gap: 0.28rem
+
+                            span
+                                display: inline-block
+                                background: #f3f4f6
+                                color: #1f2937
+                                border: 1px solid #e5e7eb
+                                border-radius: 999px
+                                padding: 0.14rem 0.5rem
+                                font-size: 0.74rem
+                                font-weight: 500
+                                line-height: 1.25
+
+                .detalles-proyecto
+                    position: absolute
+                    bottom: -100%
+                    left: 0
+                    width: 100%
+                    height: 100%
+                    background: rgba(255, 255, 255, 0.98)
+                    color: #000000
+                    padding: 1.15rem 1rem
+                    box-sizing: border-box
+                    display: flex
+                    flex-direction: column
+                    justify-content: space-between
+                    z-index: 10
+                    transition: bottom 0.4s cubic-bezier(0.25, 1, 0.5, 1)
+
+                    h4
+                        font-size: 1.08rem
+                        line-height: 1.25
+                        border-bottom: 2px solid #969a97
+                        padding-bottom: 6px
+                        padding-right: 2.25rem
+                        margin-bottom: 0.5rem
+                        color: #111827
+
+                    .descripcion-larga
+                        font-size: 0.84rem
+                        line-height: 1.45
+                        font-weight: 400
+                        text-align: left
+                        color: #1f2937
+                        overflow-y: auto
+                        flex: 1
+                        margin-bottom: 0.75rem
+                        padding-right: 0.25rem
+
+                    .btn-enlace
+                        display: block
+                        text-align: center
+                        background: #111827
+                        color: #ffffff
+                        padding: 0.5rem
+                        text-decoration: none
+                        font-size: 0.88rem
+                        font-weight: bold
+                        border-radius: 4px
+                        transition: background 0.2s
+                        &:hover
+                            background: $rojo
+
+                    .proyecto-meta
+                        display: block
+                        text-align: center
+                        background: #f3f4f6
+                        color: #374151
+                        border: 1px solid #d1d5db
+                        padding: 0.45rem 0.6rem
+                        font-size: 0.78rem
+                        font-weight: 500
+                        border-radius: 4px
+
+                .toggle-proyecto:checked ~ .detalles-proyecto
+                    bottom: 0
+
     .conocimientos
-        min-height: 100vh
-        background: $blanco 
+        background: $blanco
         color: $negro
-        padding: 3rem 0
+        padding: 4.5rem 0
         margin-bottom: 3rem
         .contenedor
             .contenedor-conocimientos
                 display: grid
-                grid-template-columns: repeat(auto-fit, minmax(21.875rem, 1fr) )
-                grid-row-gap: 2rem
+                grid-template-columns: repeat(auto-fit, minmax(18.75rem, 1fr))
+                grid-gap: 2.5rem 1.5rem
                 .tarjeta
-                    margin: 4rem auto 0 auto
+                    margin: 1rem auto 0 auto
                     position: relative
                     width: 18.75rem
                     height: 25rem
                     background: #262626
                     overflow: hidden
-                    input, 
+                    border-radius: 0.5rem
+                    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16)
+                    input,
                     .cambio
                         position: absolute
                         width: 3.125rem
@@ -210,16 +332,30 @@
                         bottom: 1.25rem
                         right: 1.25rem
                         outline: none
-                        z-index: 10
+                        z-index: 11
                     input
+                        z-index: 12
                         opacity: 0
+                        margin: 0
                         &:hover
                             cursor: pointer
+                        &:focus-visible ~ .cambio
+                            outline: 2px solid $rojo
+                            outline-offset: 2px
                         &:checked ~ .black
                             box-shadow: 0 0 0 31.25rem #0d0d0d
                             transform: rotate(-225deg)
                         &:checked ~ .red
                             box-shadow: 0 0 0 31.25rem #770000
+                            transform: rotate(225deg)
+                        &:checked ~ .blue
+                            box-shadow: 0 0 0 31.25rem #0c356a
+                            transform: rotate(225deg)
+                        &:checked ~ .green
+                            box-shadow: 0 0 0 31.25rem #0f4d27
+                            transform: rotate(-225deg)
+                        &:checked ~ .orange
+                            box-shadow: 0 0 0 31.25rem #8a3b08
                             transform: rotate(225deg)
                     .cambio
                         pointer-events: none
@@ -233,13 +369,25 @@
                         box-shadow: 0 0 0 0px #393939
                     .red
                         box-shadow: 0 0 0 0px #cc4545
-                    .img, 
+                    .blue
+                        box-shadow: 0 0 0 0px #1e56a0
+                    .green
+                        box-shadow: 0 0 0 0px #1e7e34
+                    .orange
+                        box-shadow: 0 0 0 0px #c05621
+                    .img,
                     .detalles
                         position: absolute
                         top: 0
                         left: 0
                         width: 100%
                         height: 100%
+                    .img
+                        img
+                            width: 100%
+                            height: 100%
+                            object-fit: cover
+                            display: block
                     .detalles
                         padding: 1.25rem
                         box-sizing: border-box
@@ -247,33 +395,42 @@
                         pointer-events: none
                         transition: .5s
                         opacity: 0
-                    input:checked ~ .detalles
-                        opacity: 1
-                        transition-delay: .5s 
-                    .detalles 
+                        overflow-y: auto
                         font-family: $fuente_principal
                         p
                             font-size: 0.9rem
                             font-weight: 300
                             color: $blanco
                             line-height: 1.5rem
-                            letter-spacing: 1.6px
+                            letter-spacing: 0.8px
                         h3
-                            margin-bottom: 0.3125rem
+                            margin-bottom: 0.5rem
                             color: $blanco
                             text-align: center
+                    input:checked ~ .detalles
+                        opacity: 1
+                        transition-delay: .45s
+                        pointer-events: auto
+
     .certificados
-        min-height: 100vh
-        padding: 3rem 0
+        padding: 4.5rem 0
         margin-bottom: 2rem
         .contenedor-certificados
             display: grid
             justify-content: center
-            grid-template-columns: repeat(auto-fit, minmax(21.875rem, 1fr))
+            grid-template-columns: repeat(auto-fit, minmax(18.75rem, 1fr))
             grid-gap: 2rem
+            a
+                display: block
+                overflow: hidden
+                border-radius: 0.35rem
+                aspect-ratio: 4 / 3
+                background: #18181b
             img
                 width: 100%
                 height: 100%
-                transition: all .5s ease-in-out
+                object-fit: cover
+                display: block
+                transition: transform .4s ease-in-out
                 &:hover
-                    transform: scale(1.1)
+                    transform: scale(1.06)

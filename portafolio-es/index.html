@@ -1,48 +1,60 @@
-<!DOCTYPE html>
-<html class="no-js">
+﻿<!DOCTYPE html>
+<html lang="es" class="no-js">
 
-<head lang="es">
+<head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Portafolio de un estudainte de 7mo semestre  de la ingenieria en Robotica y sistemas digitales.">
-    <meta name="keywords" content="Desarrollador, Estudiante, Robotica, Sistemas Digitales, Desarrollador Web">
-    <meta name="author" content="Fabian Erubiel Rojas Yañez">
+    <meta name="description" content="Portafolio profesional de Fabián Erubiel Rojas Yañez, Ingeniero en Robótica y Sistemas Digitales especializado en inteligencia artificial, visión computacional, robótica móvil y sistemas embebidos.">
+    <meta name="author" content="Fabián Erubiel Rojas Yañez">
+    <meta property="og:title" content="Fabián Rojas | Ingeniero en Robótica y Sistemas Digitales">
+    <meta property="og:description" content="Proyectos en ROS 2, visión artificial, aprendizaje automático, sistemas embebidos, FPGA e IoT.">
+    <meta property="og:type" content="website">
 
-    <title>Portafolio</title>
+    <title>Fabián Rojas | Ingeniero en Robótica y Sistemas Digitales</title>
 
-    <link rel="shortcut icon" href="portafolio-es/img/icons/app-red-small.ico">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" />
+    <link rel="shortcut icon" href="img/icons/app-red-small.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.1/css/all.css">
     <link href="https://fonts.googleapis.com/css?family=Indie+Flower&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css?family=Oswald:300,400,500,600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="portafolio-es/css/lightbox.min.css">
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-    <link rel="stylesheet" href="portafolio-es/css/style.css">
+    <link rel="stylesheet" href="css/lightbox.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <nav class="menu">
+    <nav class="menu" aria-label="Navegación principal">
         <div class="foto">
-            <p><img src="portafolio-es/img/foto.webp" alt="Fabian ErubieL Rojas Yanez" class="foto"></p>
+            <img src="img/foto.webp" alt="Fabián Erubiel Rojas Yañez">
         </div>
         <div class="contenedor contenedor-menu">
             <a href="#sobre-mi">Sobre mí</a>
+            <a href="#trayectoria">Trayectoria</a>
             <a href="#proyectos">Proyectos</a>
             <a href="#conocimientos">Habilidades</a>
             <a href="#certificados">Certificados</a>
             <a href="#contacto">Contacto</a>
         </div>
-        <div class="idiomas">
-            
+        <div class="idiomas" role="group" aria-label="Selector de idioma">
+            <a href="index.html" class="lang-btn active" aria-current="page">ES</a>
+            <a href="../portafolio-en/index.html" class="lang-btn" hreflang="en">EN</a>
         </div>
     </nav>
+
     <header class="header">
         <div class="contenedor contenedor-header">
-            <div class="nombre">
-                <span class="fade-in">Fabian Erubiel Rojas Yañez</span>
+            <h1 class="nombre">
+                <span class="fade-in">Fabián Erubiel Rojas Yañez</span>
+            </h1>
+            <h2 class="profesion">Ingeniero en Robótica y Sistemas Digitales</h2>
+            <div class="header-cta">
+                <a href="#proyectos" class="btn-cta-primary">
+                    <i class="fas fa-folder-open" aria-hidden="true"></i> Ver proyectos
+                </a>
+                <a href="docs/CV_FabianErubielRojasYanez_Robotics_English.pdf" target="_blank" rel="noopener noreferrer" class="btn-cta-secondary">
+                    <i class="fas fa-file-pdf" aria-hidden="true"></i> Descargar CV (PDF)
+                </a>
             </div>
-            <h2 class="profesion">Estudiante de Ingenieria en Robotica y Sistemas Digitales</h2>
         </div>
     </header>
 
@@ -54,592 +66,931 @@
                     <p class="descripcion">
                         $
                         <span id="tagline">
-                        Bienvenido. <br><br>
+                            Bienvenido. <br><br>
 
-                        Soy Ingeniero en Robótica y Sistemas Digitales por el Tecnológico de Monterrey, Campus Querétaro. 
-                        He concluido la totalidad de mis materias y actualmente me encuentro en proceso de obtener mi título profesional.
-                        Mi principal interés se centra en el desarrollo de soluciones tecnológicas que integren inteligencia artificial,
-                        aprendizaje automático, ciencia de datos, robótica y sistemas embebidos para resolver problemas reales.
-                        <br><br>
+                            Soy Ingeniero en Robótica y Sistemas Digitales por el Tecnológico de Monterrey, Campus Querétaro.
+                            He concluido la totalidad de mis materias y actualmente me encuentro en proceso de obtener mi título profesional.
+                            Mi principal interés se centra en el desarrollo de soluciones tecnológicas que integren inteligencia artificial,
+                            aprendizaje automático, ciencia de datos, robótica y sistemas embebidos para resolver problemas reales.
+                            <br><br>
 
-                        Disfruto diseñar, desarrollar y experimentar con nuevas tecnologías, desde modelos de IA y visión computacional
-                        hasta aplicaciones de automatización, análisis de datos y desarrollo de software. Siempre busco aprender nuevas
-                        herramientas y enfrentar proyectos que representen un reto técnico.
-                        <br><br>
+                            Disfruto diseñar, desarrollar y experimentar con nuevas tecnologías, desde modelos de IA y visión computacional
+                            hasta aplicaciones de automatización, análisis de datos y desarrollo de software. Siempre busco aprender nuevas
+                            herramientas y enfrentar proyectos que representen un reto técnico.
+                            <br><br>
 
-                        Más sobre mí: <br><br>
+                            Más sobre mí: <br><br>
 
-                        Tengo experiencia en Python, C++, JavaScript y MATLAB, además de conocimientos en desarrollo web,
-                        aprendizaje automático, análisis de datos, visión computacional, procesamiento de señales,
-                        estructuras de datos, algoritmos, electrónica, sensores, sistemas embebidos, robótica móvil
-                        y brazos robóticos. Me apasiona seguir aprendiendo y aplicar la tecnología para crear soluciones
-                        innovadoras con impacto en la industria y la sociedad.
-                    </span>
-                    <del id="pow-trigger"></del>
+                            Tengo experiencia en Python, C++, JavaScript y MATLAB, además de conocimientos en desarrollo web,
+                            aprendizaje automático, análisis de datos, visión computacional, procesamiento de señales,
+                            estructuras de datos, algoritmos, electrónica, sensores, sistemas embebidos, robótica móvil
+                            y brazos robóticos. Me apasiona seguir aprendiendo y aplicar la tecnología para crear soluciones
+                            innovadoras con impacto en la industria y la sociedad.
+                        </span>
                     </p>
                 </div>
             </div>
         </section>
 
+        <section class="resumen-perfil" aria-labelledby="trayectoria">
+            <h2 class="titulo" id="trayectoria">Educación, logros y socios formadores</h2>
+            <div class="contenedor contenedor-resumen">
+                <article class="resumen-card">
+                    <div class="resumen-icono"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
+                    <span class="resumen-etiqueta">Educación</span>
+                    <h3>Tecnológico de Monterrey</h3>
+                    <p>Ingeniero en Robótica y Sistemas Digitales (Campus Querétaro). Materias concluidas al 100%, en proceso de titulación.</p>
+                </article>
+
+                <article class="resumen-card">
+                    <div class="resumen-icono"><i class="fas fa-trophy" aria-hidden="true"></i></div>
+                    <span class="resumen-etiqueta">Reconocimientos</span>
+                    <h3>1.er Lugar Expo Ingenierías</h3>
+                    <p>Primer lugar del Depto. de Computación (Expo Ingenierías 2023) y ganador en REC Foundation Online Challenges 2024 (Equipo ITSMQ).</p>
+                </article>
+
+                <article class="resumen-card">
+                    <div class="resumen-icono"><i class="fas fa-handshake" aria-hidden="true"></i></div>
+                    <span class="resumen-etiqueta">Socios Formadores</span>
+                    <h3>Proyectos con Industria</h3>
+                    <p>Soluciones diseñadas y defendidas ante Intel México (FPGA), Manchester Robotics &amp; NVIDIA (ROS 2), CAETEC (PID) y MIGSO-PCUBED.</p>
+                </article>
+
+                <article class="resumen-card">
+                    <div class="resumen-icono"><i class="fas fa-microchip" aria-hidden="true"></i></div>
+                    <span class="resumen-etiqueta">Certificación &amp; Enfoque</span>
+                    <h3>IA, Visión y Embebidos</h3>
+                    <p>Certificado Deep Learning (NVIDIA) y redes Cisco; enfocado en robótica autónoma, visión artificial, FPGA e IoT.</p>
+                </article>
+            </div>
+        </section>
+
         <section class="proyectos">
-    <h2 class="titulo" id="proyectos">Algunos proyectos realizados:</h2>
-    <div class="contenedor contenedor-proyectos">
+            <h2 class="titulo" id="proyectos">Proyectos universitarios y destacados</h2>
 
-        <!-- PROYECTO 1: Navegación Autónoma -->
-        <div class="proyecto">
-            <input type="checkbox" class="toggle-proyecto">
-            <div class="cambio red">+</div>
-            <div class="foto">
-                <a href="https://github.com/FabianRoYa/TE3002B_FinalProject" target="_blank">
-                    <img src="portafolio-es/img/proyectos/puzzlebot.jpg" alt="Navegación Autónoma">
-                </a>
+            <div class="filtros-proyectos" role="group" aria-label="Filtrar proyectos por área">
+                <button type="button" class="filtro-btn activo" data-filter="todos" aria-pressed="true">Todos (20)</button>
+                <button type="button" class="filtro-btn" data-filter="robotica" aria-pressed="false">Robótica y Control (4)</button>
+                <button type="button" class="filtro-btn" data-filter="embebidos" aria-pressed="false">Embebidos, FPGA e IoT (6)</button>
+                <button type="button" class="filtro-btn" data-filter="datos" aria-pressed="false">IA, Datos y Señales (4)</button>
+                <button type="button" class="filtro-btn" data-filter="software" aria-pressed="false">Software, Redes y Gestión (6)</button>
             </div>
-            <div class="info">
-                <h4>Navegación Autónoma</h4>
-                <div class="tech">
-                    <h5>Tecnologías utilizadas:</h5>
-                    <p>
-                        <span class="ros2">ROS 2</span> - <span class="python">Python</span> - <span class="yolov8">YOLOv8</span> <br>
-                        - <span class="vision">Visión Artificial</span> - <span class="neuronales">Redes Neuronales </span> <br> 
-                        <span class="linux">Linux</span>
-                    </p>
+            <p class="proyectos-contador" id="proyectos-contador">Mostrando 20 de 20 proyectos</p>
+
+            <div class="contenedor contenedor-proyectos">
+
+                <!-- 1. Navegación Autónoma ROS 2 & YOLOv8 -->
+                <div class="proyecto" data-category="robotica">
+                    <input type="checkbox" class="toggle-proyecto" aria-label="Ver detalles de Navegación Autónoma en ROS 2">
+                    <div class="cambio">+</div>
+                    <div class="foto">
+                        <a href="https://github.com/FabianRoYa/TE3002B_FinalProject" target="_blank" rel="noopener noreferrer">
+                            <img src="img/proyectos/puzzlebot.jpg" alt="Robot móvil Puzzlebot con navegación autónoma en ROS 2" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="info">
+                        <h4>Navegación Autónoma en ROS 2</h4>
+                        <div class="tech">
+                            <h5>Tecnologías utilizadas:</h5>
+                            <div class="tech-tags">
+                                <span>ROS 2</span>
+                                <span>Python</span>
+                                <span>YOLOv8 / CNN</span>
+                                <span>Jetson Nano</span>
+                                <span>PID / Difuso</span>
+                                <span>Linux</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalles-proyecto">
+                        <h4>Navegación Autónoma en ROS 2</h4>
+                        <p class="descripcion-larga">
+                            Arquitectura de navegación autónoma en ROS 2 sobre robot móvil Puzzlebot (Manchester Robotics) con NVIDIA Jetson Nano. Integra redes neuronales (YOLOv8 y CNN personalizada) para detectar señales viales y obstáculos en tiempo real, junto con control híbrido PID y Controlador Difuso Tsukamoto.
+                        </p>
+                        <a href="https://github.com/FabianRoYa/TE3002B_FinalProject" target="_blank" rel="noopener noreferrer" class="btn-enlace">Ver repositorio</a>
+                    </div>
                 </div>
-            </div>
-            <div class="detalles-proyecto">
-                <h4>Navegación Autónoma</h4>
-                <p class="descripcion-larga">
-                    Desarrollo de un sistema de navegación autónoma implementando ROS 2 y detección de objetos mediante YOLOv8. Permite a la plataforma robótica procesar entornos dinámicos en tiempo real, evadir obstáculos mediante redes neuronales y ejecutar trayectorias óptimas bajo entornos Linux.
-                </p>
-                <a href="https://github.com/FabianRoYa/TE3002B_FinalProject" target="_blank" class="btn-enlace">Ver repositorio</a>
-            </div>
-        </div>
 
-        <!-- PROYECTO 2: Kiosko TEC -->
-        <div class="proyecto">
-            <input type="checkbox" class="toggle-proyecto">
-            <div class="cambio red">+</div>
-            <div class="foto">
-                <a href="https://youtu.be/b0O0PhQxmKU?si=XiYcUVDwRujbNLCn" target="_blank">
-                    <img src="portafolio-es/img/proyectos/raspberry.png" alt="Kiosko TEC">
-                </a>
-            </div>
-            <div class="info">
-                <h4>Kiosko TEC</h4>
-                <div class="tech">
-                    <h5>Tecnologías utilizadas:</h5>
-                    <p>
-                        <span class="html">HTML 5</span> - <span class="css">CSS 3</span> - <span class="javascript">JavaScript</span> - <span class="python">Python</span> <br>
-                        - <span class="senales">Análisis de señales</span> - <span class="linux"> Linux </span>
-                    </p>
+                <!-- 2. SLAM, Laberintos y Brazo Robótico 6-DOF -->
+                <div class="proyecto" data-category="robotica">
+                    <input type="checkbox" class="toggle-proyecto" aria-label="Ver detalles de SLAM, Laberintos y Brazo 6-DOF">
+                    <div class="cambio">+</div>
+                    <div class="foto">
+                        <img src="img/proyectos/slam-brazo.svg" alt="Diagrama de SLAM Nav2 y Brazo Robótico 6-DOF" loading="lazy">
+                    </div>
+                    <div class="info">
+                        <h4>SLAM, Laberintos y Brazo 6-DOF</h4>
+                        <div class="tech">
+                            <h5>Tecnologías utilizadas:</h5>
+                            <div class="tech-tags">
+                                <span>ROS 2</span>
+                                <span>Nav2 / SLAM</span>
+                                <span>EKF / LiDAR 2D</span>
+                                <span>Gazebo / RViz</span>
+                                <span>Qt HMI</span>
+                                <span>Modbus TCP/IP</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalles-proyecto">
+                        <h4>SLAM, Laberintos y Brazo 6-DOF</h4>
+                        <p class="descripcion-larga">
+                            Resolución autónoma de laberintos mediante slam_toolbox, stack Nav2 y algoritmos Bug0/Bug2 validados en Gazebo y RViz, usando un Filtro de Kalman Extendido (EKF) con encoders, LiDAR 2D y marcadores ArUco. Incluye una interfaz HMI en Qt para controlar un brazo industrial 6-DOF vía Modbus TCP/IP en paletizado.
+                        </p>
+                        <span class="proyecto-meta">Integración Robótica · Scrum / Kanban</span>
+                    </div>
                 </div>
-            </div>
-            <div class="detalles-proyecto">
-                <h4>Kiosko TEC</h4>
-                <p class="descripcion-larga">
-                    Interfaz interactiva y sistema embebido diseñado para la gestión y visualización de datos en campus. Incorpora una arquitectura web robusta conectada a scripts de Python enfocados en el procesamiento y análisis de señales externas, corriendo de manera dedicada sobre sistemas Linux.
-                </p>
-                <a href="https://youtu.be/b0O0PhQxmKU?si=XiYcUVDwRujbNLCn" target="_blank" class="btn-enlace">Ver repositorio</a>
-            </div>
-        </div>
 
-        <!-- PROYECTO 3: Predicción de Ruta para Emergencias -->
-        <div class="proyecto">
-            <input type="checkbox" class="toggle-proyecto">
-            <div class="cambio red">+</div>
-            <div class="foto">
-                <a href="https://github.com/FabianRoYa/Embebidos-Avanzados" target="_blank">
-                    <img src="portafolio-es/img/proyectos/embebidosav.png" alt="Predicción de Ruta">
-                </a>
-            </div>
-            <div class="info">
-                <h4>Predicción de Ruta para Emergencias</h4>
-                <div class="tech">
-                    <h5>Tecnologías utilizadas:</h5>
-                    <p>
-                        <span class="senales">Análisis de señales</span> - <span class="dsp">DSP</span> - <span class="paralelo">Computación paralela</span> - <span class="iot">IoT</span>
-                    </p>
+                <!-- 3. Control Autónomo de UAV (DJI Tello) -->
+                <div class="proyecto" data-category="robotica">
+                    <input type="checkbox" class="toggle-proyecto" aria-label="Ver detalles de Control Autónomo de UAV DJI Tello">
+                    <div class="cambio">+</div>
+                    <div class="foto">
+                        <a href="https://drive.google.com/drive/folders/1l1qIGwRVcQuy9PTFCHDlEfiFsnzbSgUz?usp=sharing" target="_blank" rel="noopener noreferrer">
+                            <img src="img/proyectos/tello.avif" alt="Dron DJI Tello con visión computacional y control gestual" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="info">
+                        <h4>Control Autónomo de UAV (DJI Tello)</h4>
+                        <div class="tech">
+                            <h5>Tecnologías utilizadas:</h5>
+                            <div class="tech-tags">
+                                <span>Python</span>
+                                <span>Visión Artificial</span>
+                                <span>MediaPipe</span>
+                                <span>Control PID</span>
+                                <span>Robótica Aérea</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalles-proyecto">
+                        <h4>Control Autónomo de UAV</h4>
+                        <p class="descripcion-larga">
+                            Control de vuelo en bucle cerrado (PID) para drones DJI Tello mediante visión computacional en Python, logrando seguimiento autónomo de líneas por color y rastreo de objetos en movimiento. Complementado con un sistema de navegación gestual en tiempo real utilizando MediaPipe.
+                        </p>
+                        <a href="https://drive.google.com/drive/folders/1l1qIGwRVcQuy9PTFCHDlEfiFsnzbSgUz?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-enlace">Ver proyecto</a>
+                    </div>
                 </div>
-            </div>
-            <div class="detalles-proyecto">
-                <h4>Ruta de Emergencias</h4>
-                <p class="descripcion-larga">
-                    Algoritmo predictivo de rutas críticas para unidades de emergencia mediante IoT y procesamiento digital de señales (DSP). La arquitectura implementa computación paralela para optimizar tiempos de cómputo aritmético, procesando grandes flujos de variables viales simultáneamente.
-                </p>
-                <a href="https://github.com/FabianRoYa/Embebidos-Avanzados" target="_blank" class="btn-enlace">Ver repositorio</a>
-            </div>
-        </div>
 
-        <!-- PROYECTO 4: AI Drone (Robótica) -->
-        <div class="proyecto">
-            <input type="checkbox" class="toggle-proyecto">
-            <div class="cambio red">+</div>
-            <div class="foto">
-                <a href="https://drive.google.com/drive/folders/1l1qIGwRVcQuy9PTFCHDlEfiFsnzbSgUz?usp=sharing" target="_blank">
-                    <img src="portafolio-es/img/proyectos/tello.avif" alt="AI Drone">
-                </a>
-            </div>
-            <div class="info">
-                <h4>DJI Tello</h4>
-                <div class="tech">
-                    <h5>Tecnologías utilizadas:</h5>
-                    <p>
-                        <span class="python">Python</span> - <span class="vision">Vision Artificial</span> - <span class="control">Control Lineal</span> - <span class="bootstrap">Robótica Autónoma</span>
-                    </p>
+                <!-- 4. Control PID Térmico Acuícola (CAETEC) -->
+                <div class="proyecto" data-category="robotica">
+                    <input type="checkbox" class="toggle-proyecto" aria-label="Ver detalles de Control PID Térmico Acuícola CAETEC">
+                    <div class="cambio">+</div>
+                    <div class="foto">
+                        <img src="img/proyectos/control-pid-caetec.svg" alt="Respuesta temporal del controlador PID térmico a 28 grados" loading="lazy">
+                    </div>
+                    <div class="info">
+                        <h4>Control PID Térmico Acuícola</h4>
+                        <div class="tech">
+                            <h5>Tecnologías utilizadas:</h5>
+                            <div class="tech-tags">
+                                <span>Control PID</span>
+                                <span>Sensores</span>
+                                <span>Relevadores SSR</span>
+                                <span>Sistemas Dinámicos</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalles-proyecto">
+                        <h4>Control PID Térmico (CAETEC)</h4>
+                        <p class="descripcion-larga">
+                            Diseño y sintonización de un controlador PID (Kp, Ki, Kd) en lazo cerrado para regular la temperatura del agua en 28 °C en estanques de cultivo acuícola con mínimo sobretiro. Integró sensores térmicos acuáticos, actuadores resistivos y relevadores de estado sólido (SSR), validado ante el socio formador CAETEC.
+                        </p>
+                        <span class="proyecto-meta">Socio Formador: CAETEC</span>
+                    </div>
                 </div>
-            </div>
-            <div class="detalles-proyecto">
-                <h4>AI Drone</h4>
-                <p class="descripcion-larga">
-                    Sistema de vuelo guiado para cuadricópteros basado en visión artificial y teoría de control lineal. A través de scripts de Python, el drone procesa su entorno de manera autónoma, logrando estabilidad cinemática precisa y seguimiento automático de objetivos visuales definidos.
-                </p>
-                <a href="https://drive.google.com/drive/folders/1l1qIGwRVcQuy9PTFCHDlEfiFsnzbSgUz?usp=sharing" target="_blank" class="btn-enlace">Ver Proyecto</a>
-            </div>
-        </div>
 
-        <!-- PROYECTO 5: AI Drone -->
-        <div class="proyecto">
-            <input type="checkbox" class="toggle-proyecto">
-            <div class="cambio red">+</div>
-            <div class="foto">
-                <a href="https://drive.google.com/drive/folders/1l1qIGwRVcQuy9PTFCHDlEfiFsnzbSgUz?usp=sharing" target="_blank">
-                    <img src="portafolio-es/img/proyectos/tello.avif" alt="AI Drone">
-                </a>
-            </div>
-            <div class="info">
-                <h4>Navegación Autónoma por Laberintos</h4>
-                <div class="tech">
-                    <h5>Tecnologías utilizadas:</h5>
-                    <p>
-                        <span class="linux">Linux</span> - <span class="robotica">Robótica</span> - <span class="control">Control Lineal</span> - <span class="sensores">Sensores</span>
-                    </p>
+                <!-- 5. Kiosko Inteligente Accesible (Expo Ingenierías) -->
+                <div class="proyecto" data-category="embebidos">
+                    <input type="checkbox" class="toggle-proyecto" aria-label="Ver detalles de Kiosko Inteligente Accesible">
+                    <div class="cambio">+</div>
+                    <div class="foto">
+                        <a href="https://youtu.be/b0O0PhQxmKU?si=XiYcUVDwRujbNLCn" target="_blank" rel="noopener noreferrer">
+                            <img src="img/proyectos/raspberry.png" alt="Kiosko inteligente accesible basado en Raspberry Pi" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="info">
+                        <h4>Kiosko Inteligente Accesible</h4>
+                        <div class="tech">
+                            <h5>Tecnologías utilizadas:</h5>
+                            <div class="tech-tags">
+                                <span>Raspberry Pi</span>
+                                <span>Python</span>
+                                <span>HTML 5 / CSS 3</span>
+                                <span>JavaScript</span>
+                                <span>ATmega328 / RTOS</span>
+                                <span>Linux</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalles-proyecto">
+                        <h4>Kiosko TEC · 1.er Lugar Expo Ingenierías</h4>
+                        <p class="descripcion-larga">
+                            Ganador del 1.er Lugar en Expo Ingenierías (Tec de Monterrey). Kiosco accesible con interfaz de voz para usuarios con discapacidad visual sobre Raspberry Pi y Linux, conectado a APIs institucionales para navegación en mapa, asesorías y pedidos. Incluye trabajo a bajo nivel en ensamblador AVR (ATmega328), ADC, UART, PWM y RTOS.
+                        </p>
+                        <a href="https://youtu.be/b0O0PhQxmKU?si=XiYcUVDwRujbNLCn" target="_blank" rel="noopener noreferrer" class="btn-enlace">Ver demo en video</a>
+                    </div>
                 </div>
-            </div>
-            <div class="detalles-proyecto">
-                <h4>AI Drone Interface</h4>
-                <p class="descripcion-larga">
-                    Despliegue de una estación de control basada en web utilizando Bootstrap para la telemetría gráfica en tiempo real. La interfaz se comunica mediante sockets con el backend de Python que administra los lazos de control lineal y telemetría de video por visión artificial.
-                </p>
-                <a href="https://drive.google.com/drive/folders/1l1qIGwRVcQuy9PTFCHDlEfiFsnzbSgUz?usp=sharing" target="_blank" class="btn-enlace">Ver Proyecto</a>
-            </div>
-        </div>
 
-        <!-- PROYECTO 6: AI Drone -->
-        <div class="proyecto">
-            <input type="checkbox" class="toggle-proyecto">
-            <div class="cambio red">+</div>
-            <div class="foto">
-                <a href="https://drive.google.com/drive/folders/1l1qIGwRVcQuy9PTFCHDlEfiFsnzbSgUz?usp=sharing" target="_blank">
-                    <img src="portafolio-es/img/proyectos/tello.avif" alt="AI Drone">
-                </a>
-            </div>
-            <div class="info">
-                <h4>AI Drone v3</h4>
-                <div class="tech">
-                    <h5>Tecnologías utilizadas:</h5>
-                    <p>
-                        <span class="python">Python</span> - <span class="vision">Vision Artificial</span> - <span class="control">Control Lineal</span> - <span class="bootstrap">Bootstrap</span>
-                    </p>
+                <!-- 6. Smart Traffic IoT (Emergencias) -->
+                <div class="proyecto" data-category="embebidos">
+                    <input type="checkbox" class="toggle-proyecto" aria-label="Ver detalles de Smart Traffic IoT para Emergencias">
+                    <div class="cambio">+</div>
+                    <div class="foto">
+                        <a href="https://github.com/FabianRoYa/Embebidos-Avanzados" target="_blank" rel="noopener noreferrer">
+                            <img src="img/proyectos/embebidosav.png" alt="Sistema Smart Traffic IoT con nodos ESP32 y MQTT" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="info">
+                        <h4>Smart Traffic IoT (Emergencias)</h4>
+                        <div class="tech">
+                            <h5>Tecnologías utilizadas:</h5>
+                            <div class="tech-tags">
+                                <span>ESP32</span>
+                                <span>DSP Embebido</span>
+                                <span>MQTT</span>
+                                <span>Cómputo Paralelo</span>
+                                <span>IoT</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalles-proyecto">
+                        <h4>Smart Traffic IoT · Ola Verde</h4>
+                        <p class="descripcion-larga">
+                            Sistema ciberfísico Smart City con una red de 4 nodos ESP32 que aplican DSP embebido para filtrar ruido de tráfico e identificar espectralmente sirenas de ambulancia. Transmiten telemetría vía MQTT a un servidor con cómputo en paralelo que predice la ruta hospitalaria y automatiza semáforos en "ola verde".
+                        </p>
+                        <a href="https://github.com/FabianRoYa/Embebidos-Avanzados" target="_blank" rel="noopener noreferrer" class="btn-enlace">Ver repositorio</a>
+                    </div>
                 </div>
-            </div>
-            <div class="detalles-proyecto">
-                <h4>AI Drone Advanced</h4>
-                <p class="descripcion-larga">
-                    Módulos avanzados de navegación aérea. Integra filtros digitales aplicados a las señales capturadas por las cámaras del drone, mejorando la respuesta del control lineal frente a perturbaciones ambientales de viento y pérdida de iluminación.
-                </p>
-                <a href="https://drive.google.com/drive/folders/1l1qIGwRVcQuy9PTFCHDlEfiFsnzbSgUz?usp=sharing" target="_blank" class="btn-enlace">Ver Proyecto</a>
-            </div>
-        </div>
 
-        <!-- PROYECTO 7: AI Drone -->
-        <div class="proyecto">
-            <input type="checkbox" class="toggle-proyecto">
-            <div class="cambio red">+</div>
-            <div class="foto">
-                <a href="https://drive.google.com/drive/folders/1l1qIGwRVcQuy9PTFCHDlEfiFsnzbSgUz?usp=sharing" target="_blank">
-                    <img src="portafolio-es/img/proyectos/tello.avif" alt="AI Drone">
-                </a>
-            </div>
-            <div class="info">
-                <h4>AI Drone Swarm</h4>
-                <div class="tech">
-                    <h5>Tecnologías utilizadas:</h5>
-                    <p>
-                        <span class="python">Python</span> - <span class="vision">Vision Artificial</span> - <span class="control">Control Lineal</span> - <span class="bootstrap">Bootstrap</span>
-                    </p>
+                <!-- 7. Diseño Digital en FPGA (Intel México) -->
+                <div class="proyecto" data-category="embebidos">
+                    <input type="checkbox" class="toggle-proyecto" aria-label="Ver detalles de Diseño Digital en FPGA Intel México">
+                    <div class="cambio">+</div>
+                    <div class="foto">
+                        <img src="img/proyectos/fpga-intel.svg" alt="Arquitectura FPGA Intel MAX 10 con procesador GUMNUT y UART" loading="lazy">
+                    </div>
+                    <div class="info">
+                        <h4>Diseño Digital en FPGA (Intel)</h4>
+                        <div class="tech">
+                            <h5>Tecnologías utilizadas:</h5>
+                            <div class="tech-tags">
+                                <span>FPGA MAX 10</span>
+                                <span>Verilog / VHDL</span>
+                                <span>Quartus Prime</span>
+                                <span>UART</span>
+                                <span>RTL / GUMNUT</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalles-proyecto">
+                        <h4>Diseño Digital en FPGA (Intel México)</h4>
+                        <p class="descripcion-larga">
+                            Síntesis e implementación del soft-processor GUMNUT y bloques RTL (ALUs) en tarjetas Intel MAX 10 (DE10-Lite) mediante Verilog y VHDL en Intel Quartus Prime. Integró datos en tiempo real del acelerómetro integrado y comunicación serial UART, defendiendo pruebas ante ingenieros de Intel México.
+                        </p>
+                        <span class="proyecto-meta">Socio Formador: Intel México</span>
+                    </div>
                 </div>
-            </div>
-            <div class="detalles-proyecto">
-                <h4>Control de Enjambres</h4>
-                <p class="descripcion-larga">
-                    Pruebas preliminares de control simultáneo para múltiples unidades aéreas (enjambres). Centraliza el procesamiento de visión artificial en un servidor maestro que retransmite las directrices de estabilidad lineal de forma inalámbrica a cada agente de vuelo.
-                </p>
-                <a href="https://drive.google.com/drive/folders/1l1qIGwRVcQuy9PTFCHDlEfiFsnzbSgUz?usp=sharing" target="_blank" class="btn-enlace">Ver Proyecto</a>
-            </div>
-        </div>
 
-        <!-- PROYECTO 8: AI Drone -->
-        <div class="proyecto">
-            <input type="checkbox" class="toggle-proyecto">
-            <div class="cambio red">+</div>
-            <div class="foto">
-                <a href="https://drive.google.com/drive/folders/1l1qIGwRVcQuy9PTFCHDlEfiFsnzbSgUz?usp=sharing" target="_blank">
-                    <img src="portafolio-es/img/proyectos/tello.avif" alt="AI Drone">
-                </a>
-            </div>
-            <div class="info">
-                <h4>AI Drone Navigation</h4>
-                <div class="tech">
-                    <h5>Tecnologías utilizadas:</h5>
-                    <p>
-                        <span class="python">Python</span> - <span class="vision">Vision Artificial</span> - <span class="control">Control Lineal</span> - <span class="bootstrap">Bootstrap</span>
-                    </p>
+                <!-- 8. Monitoreo Agroclimático IoT -->
+                <div class="proyecto" data-category="embebidos">
+                    <input type="checkbox" class="toggle-proyecto" aria-label="Ver detalles de Monitoreo Agroclimático IoT">
+                    <div class="cambio">+</div>
+                    <div class="foto">
+                        <img src="img/proyectos/iot-agro.svg" alt="Arquitectura IoT Agroclimática con ESP8266, n8n y MySQL" loading="lazy">
+                    </div>
+                    <div class="info">
+                        <h4>Monitoreo Agroclimático IoT</h4>
+                        <div class="tech">
+                            <h5>Tecnologías utilizadas:</h5>
+                            <div class="tech-tags">
+                                <span>ESP8266</span>
+                                <span>n8n</span>
+                                <span>MySQL</span>
+                                <span>Sensores IoT</span>
+                                <span>Dashboard Web</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalles-proyecto">
+                        <h4>Monitoreo Agroclimático IoT</h4>
+                        <p class="descripcion-larga">
+                            Firmware en microcontroladores ESP8266 para adquisición y calibración de variables ambientales y de suelo en invernadero. Orquestación automatizada de telemetría con n8n, persistencia de series de tiempo en base de datos relacional MySQL y visualización en dashboard web en tiempo real.
+                        </p>
+                        <span class="proyecto-meta">IoT &amp; Automatización de Datos</span>
+                    </div>
                 </div>
-            </div>
-            <div class="detalles-proyecto">
-                <h4>Navegación en Interiores</h4>
-                <p class="descripcion-larga">
-                    Implementación de algoritmos de localización en espacios cerrados donde el GPS no está disponible. Utiliza técnicas de odometría visual combinadas con matrices de control lineal en Python para garantizar despegues y aterrizajes automatizados de alta precisión.
-                </p>
-                <a href="https://drive.google.com/drive/folders/1l1qIGwRVcQuy9PTFCHDlEfiFsnzbSgUz?usp=sharing" target="_blank" class="btn-enlace">Ver Proyecto</a>
-            </div>
-        </div>
 
-        <!-- PROYECTO 9: AI Drone -->
-        <div class="proyecto">
-            <input type="checkbox" class="toggle-proyecto">
-            <div class="cambio red">+</div>
-            <div class="foto">
-                <a href="https://drive.google.com/drive/folders/1l1qIGwRVcQuy9PTFCHDlEfiFsnzbSgUz?usp=sharing" target="_blank">
-                    <img src="portafolio-es/img/proyectos/tello.avif" alt="AI Drone">
-                </a>
-            </div>
-            <div class="info">
-                <h4>AI Drone Navigation</h4>
-                <div class="tech">
-                    <h5>Tecnologías utilizadas:</h5>
-                    <p>
-                        <span class="python">Python</span> - <span class="vision">Vision Artificial</span> - <span class="control">Control Lineal</span> - <span class="bootstrap">Bootstrap</span>
-                    </p>
+                <!-- 9. Bioinstrumentación y Filtrado EMG -->
+                <div class="proyecto" data-category="embebidos">
+                    <input type="checkbox" class="toggle-proyecto" aria-label="Ver detalles de Bioinstrumentación y Filtrado EMG">
+                    <div class="cambio">+</div>
+                    <div class="foto">
+                        <img src="img/proyectos/bio-emg.svg" alt="Canal analógico con OpAmps y señal electromiográfica EMG" loading="lazy">
+                    </div>
+                    <div class="info">
+                        <h4>Bioinstrumentación y Señales EMG</h4>
+                        <div class="tech">
+                            <h5>Tecnologías utilizadas:</h5>
+                            <div class="tech-tags">
+                                <span>OpAmps</span>
+                                <span>Filtros Activos</span>
+                                <span>Bioseñales EMG</span>
+                                <span>Multisim / LTspice</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalles-proyecto">
+                        <h4>Bioinstrumentación y Señales EMG</h4>
+                        <p class="descripcion-larga">
+                            Diseño y simulación SPICE (Multisim / LTspice) de un canal de adquisición analógico para señales electromiográficas de superficie (EMG), amplificando microvoltajes y filtrando interferencias para prótesis robóticas. Incluyó acondicionamiento con OpAmps para escalar sensores industriales de CO2 de [-1V, +5V] a [-3V, +3V].
+                        </p>
+                        <span class="proyecto-meta">Electrónica Analógica &amp; Bioseñales</span>
+                    </div>
                 </div>
-            </div>
-            <div class="detalles-proyecto">
-                <h4>Navegación en Interiores</h4>
-                <p class="descripcion-larga">
-                    Implementación de algoritmos de localización en espacios cerrados donde el GPS no está disponible. Utiliza técnicas de odometría visual combinadas con matrices de control lineal en Python para garantizar despegues y aterrizajes automatizados de alta precisión.
-                </p>
-                <a href="https://drive.google.com/drive/folders/1l1qIGwRVcQuy9PTFCHDlEfiFsnzbSgUz?usp=sharing" target="_blank" class="btn-enlace">Ver Proyecto</a>
-            </div>
-        </div>
 
-        <!-- PROYECTO 10: AI Drone -->
-        <div class="proyecto">
-            <input type="checkbox" class="toggle-proyecto">
-            <div class="cambio red">+</div>
-            <div class="foto">
-                <a href="https://drive.google.com/drive/folders/1l1qIGwRVcQuy9PTFCHDlEfiFsnzbSgUz?usp=sharing" target="_blank">
-                    <img src="portafolio-es/img/proyectos/tello.avif" alt="AI Drone">
-                </a>
-            </div>
-            <div class="info">
-                <h4>AI Drone Navigation</h4>
-                <div class="tech">
-                    <h5>Tecnologías utilizadas:</h5>
-                    <p>
-                        <span class="python">Python</span> - <span class="vision">Vision Artificial</span> - <span class="control">Control Lineal</span> - <span class="bootstrap">Bootstrap</span>
-                    </p>
+                <!-- 10. Caracterización Fotovoltaica y MPP -->
+                <div class="proyecto" data-category="embebidos">
+                    <input type="checkbox" class="toggle-proyecto" aria-label="Ver detalles de Caracterización Fotovoltaica y Curvas MPP">
+                    <div class="cambio">+</div>
+                    <div class="foto">
+                        <img src="img/proyectos/fotovoltaico.svg" alt="Curvas I-V y P-V con Punto de Máxima Potencia fotovoltaico" loading="lazy">
+                    </div>
+                    <div class="info">
+                        <h4>Caracterización Fotovoltaica (MPP)</h4>
+                        <div class="tech">
+                            <h5>Tecnologías utilizadas:</h5>
+                            <div class="tech-tags">
+                                <span>NI Multisim</span>
+                                <span>Fotovoltaica</span>
+                                <span>Curvas I-V / P-V</span>
+                                <span>Pruebas de Campo</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalles-proyecto">
+                        <h4>Sistemas Fotovoltaicos y MPP</h4>
+                        <p class="descripcion-larga">
+                            Simulación en NI Multisim de celdas y arreglos fotovoltaicos en serie/paralelo ante variaciones de radiación y sombreado parcial (70%), junto con medición experimental en campo de Voc e Isc bajo radiación solar real para trazar curvas I-V / P-V e identificar el Punto de Máxima Potencia (MPP).
+                        </p>
+                        <span class="proyecto-meta">Sistemas Electrónicos &amp; Energía</span>
+                    </div>
                 </div>
-            </div>
-            <div class="detalles-proyecto">
-                <h4>Navegación en Interiores</h4>
-                <p class="descripcion-larga">
-                    Implementación de algoritmos de localización en espacios cerrados donde el GPS no está disponible. Utiliza técnicas de odometría visual combinadas con matrices de control lineal en Python para garantizar despegues y aterrizajes automatizados de alta precisión.
-                </p>
-                <a href="https://drive.google.com/drive/folders/1l1qIGwRVcQuy9PTFCHDlEfiFsnzbSgUz?usp=sharing" target="_blank" class="btn-enlace">Ver Proyecto</a>
-            </div>
-        </div>
 
-    </div> <!-- Cierre correcto de .contenedor-proyectos -->
-</section>
+                <!-- 11. Modelos Predictivos ML (Kaggle) -->
+                <div class="proyecto" data-category="datos">
+                    <input type="checkbox" class="toggle-proyecto" aria-label="Ver detalles de Modelos Predictivos ML Kaggle">
+                    <div class="cambio">+</div>
+                    <div class="foto">
+                        <img src="img/proyectos/ml-kaggle.svg" alt="Árbol de decisión y métricas Random Forest al 87 por ciento" loading="lazy">
+                    </div>
+                    <div class="info">
+                        <h4>Modelos Predictivos ML (Kaggle)</h4>
+                        <div class="tech">
+                            <h5>Tecnologías utilizadas:</h5>
+                            <div class="tech-tags">
+                                <span>Python</span>
+                                <span>Scikit-Learn</span>
+                                <span>Random Forest</span>
+                                <span>Regresión Logística</span>
+                                <span>Feature Engineering</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalles-proyecto">
+                        <h4>Ciencia de Datos · Propensión Bancaria</h4>
+                        <p class="descripcion-larga">
+                            Proyecto de competencia Kaggle sobre propensión de clientes bancarios. Implementación de Regresión Logística desde cero sin librerías de ML (82% de precisión) e ingeniería de características para entrenar Árboles de Decisión y Random Forest en scikit-learn optimizando accuracy, precision y recall hasta un 87%.
+                        </p>
+                        <span class="proyecto-meta">Competencia Kaggle · 87% Efectividad</span>
+                    </div>
+                </div>
 
-        <div class="conocimientos">
+                <!-- 12. Análisis Climático CeMCAQ y Smart Cities -->
+                <div class="proyecto" data-category="datos">
+                    <input type="checkbox" class="toggle-proyecto" aria-label="Ver detalles de Análisis Climático CeMCAQ y Smart Cities">
+                    <div class="cambio">+</div>
+                    <div class="foto">
+                        <img src="img/proyectos/datos-clima.svg" alt="Gráfica multivariable de seis contaminantes en seis estaciones CeMCAQ" loading="lazy">
+                    </div>
+                    <div class="info">
+                        <h4>Análisis Climático CeMCAQ</h4>
+                        <div class="tech">
+                            <h5>Tecnologías utilizadas:</h5>
+                            <div class="tech-tags">
+                                <span>Python</span>
+                                <span>Jupyter</span>
+                                <span>Análisis Multivariable</span>
+                                <span>Visualización</span>
+                                <span>Smart Cities IoT</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalles-proyecto">
+                        <h4>Datos Climáticos y Sostenibilidad</h4>
+                        <p class="descripcion-larga">
+                            Limpieza y análisis multivariable en Python (Jupyter Notebooks) de datasets del CeMCAQ sobre 6 contaminantes atmosféricos (PM10, PM2.5, O3, NO2, SO2 y CO) en 6 estaciones meteorológicas. Detectó microclimas críticos por franja horaria y formuló una red de mini-estaciones IoT para desviar tráfico vehicular.
+                        </p>
+                        <span class="proyecto-meta">Ciencia de Datos Ambientales · CeMCAQ</span>
+                    </div>
+                </div>
+
+                <!-- 13. DSP y Reconocimiento Biométrico de Voz -->
+                <div class="proyecto" data-category="datos">
+                    <input type="checkbox" class="toggle-proyecto" aria-label="Ver detalles de DSP y Reconocimiento Biométrico de Voz">
+                    <div class="cambio">+</div>
+                    <div class="foto">
+                        <img src="img/proyectos/dsp-voz.svg" alt="Espectro FFT y onda acústica de procesamiento de voz en MATLAB" loading="lazy">
+                    </div>
+                    <div class="info">
+                        <h4>DSP y Biometría de Voz</h4>
+                        <div class="tech">
+                            <h5>Tecnologías utilizadas:</h5>
+                            <div class="tech-tags">
+                                <span>MATLAB</span>
+                                <span>DSP</span>
+                                <span>FFT / PSD</span>
+                                <span>Autocorrelación</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalles-proyecto">
+                        <h4>DSP y Reconocimiento de Voz</h4>
+                        <p class="descripcion-larga">
+                            Implementación en MATLAB de la Transformada de Fourier (FFT) y Densidad Espectral de Potencia (PSD) sobre un corpus de más de 50 muestras de audio. Calculó métricas temporales, autocorrelación y promediado de señales para establecer criterios de separación espectral y diferenciación biométrica inter e intra-locutor.
+                        </p>
+                        <span class="proyecto-meta">Procesamiento Digital de Señales</span>
+                    </div>
+                </div>
+
+                <!-- 14. Bioinformática y Filogenética (SARS-CoV-2) -->
+                <div class="proyecto" data-category="datos">
+                    <input type="checkbox" class="toggle-proyecto" aria-label="Ver detalles de Bioinformática y Filogenética SARS-CoV-2">
+                    <div class="cambio">+</div>
+                    <div class="foto">
+                        <img src="img/proyectos/bioinformatica-r.svg" alt="Hélice de ARN y árbol filogenético en R" loading="lazy">
+                    </div>
+                    <div class="info">
+                        <h4>Bioinformática y Filogenética</h4>
+                        <div class="tech">
+                            <h5>Tecnologías utilizadas:</h5>
+                            <div class="tech-tags">
+                                <span>R</span>
+                                <span>Bioinformática</span>
+                                <span>Árboles Filogenéticos</span>
+                                <span>Genómica ARN</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalles-proyecto">
+                        <h4>Biología Computacional (SARS-CoV-2)</h4>
+                        <p class="descripcion-larga">
+                            Scripts en R con paqueterías bioinformáticas para procesar secuencias de ARN y construir árboles filogenéticos comparando genomas humanos y animales de SARS-CoV-2. Identificó mutaciones estructurales entre variantes en bases globales correlacionando variabilidad genética con parámetros epidemiológicos.
+                        </p>
+                        <span class="proyecto-meta">Analítica Genómica en R</span>
+                    </div>
+                </div>
+
+                <!-- 15. Optimización Logística con Grafos y Heaps -->
+                <div class="proyecto" data-category="software">
+                    <input type="checkbox" class="toggle-proyecto" aria-label="Ver detalles de Optimización Logística con Grafos">
+                    <div class="cambio">+</div>
+                    <div class="foto">
+                        <img src="img/proyectos/algoritmos-grafos.svg" alt="Grafo de ruta mínima Dijkstra para logística marítima" loading="lazy">
+                    </div>
+                    <div class="info">
+                        <h4>Optimización con Grafos y Heaps</h4>
+                        <div class="tech">
+                            <h5>Tecnologías utilizadas:</h5>
+                            <div class="tech-tags">
+                                <span>C++</span>
+                                <span>Dijkstra / BFS / DFS</span>
+                                <span>Splay Trees / Heaps</span>
+                                <span>Tablas Hash</span>
+                                <span>Big O</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalles-proyecto">
+                        <h4>Estructuras de Datos y Algoritmos</h4>
+                        <p class="descripcion-larga">
+                            Simulación de red marítima global mediante grafos y algoritmos de ruta mínima (Dijkstra, BFS, DFS) ante bloqueos logísticos. Incorporó BST, Splay Trees, Priority Queues (Heaps) para atraco prioritario de buques, Tablas Hash para indexación en O(1) y análisis formal de complejidad temporal y espacial.
+                        </p>
+                        <span class="proyecto-meta">Algoritmia Avanzada en C++</span>
+                    </div>
+                </div>
+
+                <!-- 16. Plataforma de Streaming en POO -->
+                <div class="proyecto" data-category="software">
+                    <input type="checkbox" class="toggle-proyecto" aria-label="Ver detalles de Plataforma de Streaming en POO">
+                    <div class="cambio">+</div>
+                    <div class="foto">
+                        <img src="img/proyectos/poo-streaming.svg" alt="Diagrama UML orientado a objetos para plataforma multimedia" loading="lazy">
+                    </div>
+                    <div class="info">
+                        <h4>Plataforma de Streaming en POO</h4>
+                        <div class="tech">
+                            <h5>Tecnologías utilizadas:</h5>
+                            <div class="tech-tags">
+                                <span>C++</span>
+                                <span>POO / UML</span>
+                                <span>Polimorfismo</span>
+                                <span>Sobrecarga</span>
+                                <span>Excepciones</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalles-proyecto">
+                        <h4>Arquitectura Orientada a Objetos</h4>
+                        <p class="descripcion-larga">
+                            Diseño UML e implementación en C++ para gestión multimedia (Video, Película, Serie, Episodio) aplicando herencia, clases abstractas, interfaces, polimorfismo y sobrecarga de operadores para listas de reproducción. Incorporó excepciones personalizadas y algoritmos de reporteo analítico por género.
+                        </p>
+                        <span class="proyecto-meta">Ingeniería de Software · POO</span>
+                    </div>
+                </div>
+
+                <!-- 17. Telemetría ECU en Ensamblador MARIE -->
+                <div class="proyecto" data-category="software">
+                    <input type="checkbox" class="toggle-proyecto" aria-label="Ver detalles de Telemetría ECU en Ensamblador MARIE">
+                    <div class="cambio">+</div>
+                    <div class="foto">
+                        <img src="img/proyectos/asm-ecu.svg" alt="Registros de CPU en ensamblador MARIE y tacómetro RPM" loading="lazy">
+                    </div>
+                    <div class="info">
+                        <h4>Telemetría ECU en Ensamblador</h4>
+                        <div class="tech">
+                            <h5>Tecnologías utilizadas:</h5>
+                            <div class="tech-tags">
+                                <span>Assembly MARIE</span>
+                                <span>Arquitectura CPU</span>
+                                <span>Punteros RAM</span>
+                                <span>Telemetría ECU</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalles-proyecto">
+                        <h4>Arquitectura y Telemetría ECU</h4>
+                        <p class="descripcion-larga">
+                            Programa en Lenguaje Ensamblador MARIE para procesar 50 lecturas de velocidad angular (RPM) almacenadas por una Unidad de Control Electrónico (ECU). Implementó subrutinas modulares, direccionamiento indirecto con punteros en RAM y cálculo estadístico (mínimo, máximo, media y mediana) en registros de CPU.
+                        </p>
+                        <span class="proyecto-meta">Arquitectura de Computadoras</span>
+                    </div>
+                </div>
+
+                <!-- 18. Redes Corporativas Seguras (Cisco) -->
+                <div class="proyecto" data-category="software">
+                    <input type="checkbox" class="toggle-proyecto" aria-label="Ver detalles de Redes Corporativas Seguras Cisco">
+                    <div class="cambio">+</div>
+                    <div class="foto">
+                        <img src="img/proyectos/redes-cisco.svg" alt="Topología de red WAN LAN corporativa con nueve sitios Cisco" loading="lazy">
+                    </div>
+                    <div class="info">
+                        <h4>Redes Corporativas Seguras</h4>
+                        <div class="tech">
+                            <h5>Tecnologías utilizadas:</h5>
+                            <div class="tech-tags">
+                                <span>Cisco</span>
+                                <span>IPv4 / IPv6</span>
+                                <span>VLANs</span>
+                                <span>ACLs</span>
+                                <span>Ruteo Dinámico</span>
+                                <span>NAT / PAT</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalles-proyecto">
+                        <h4>Redes Corporativas Seguras (Cisco)</h4>
+                        <p class="descripcion-larga">
+                            Topología WAN/LAN escalable para interconectar 9 sitios geográficos (HQ CDMX, sucursales y plantas) mediante direccionamiento dual-stack IPv4/IPv6, segmentación por VLANs entre áreas administrativas y de automatización agrícola (IoE), servicios DHCP, NAT/PAT, ruteo dinámico y políticas de acceso mínimo con ACLs.
+                        </p>
+                        <span class="proyecto-meta">Infraestructura &amp; Seguridad Cisco</span>
+                    </div>
+                </div>
+
+                <!-- 19. Gestión Ágil de Proyectos (MIGSO-PCUBED) -->
+                <div class="proyecto" data-category="software">
+                    <input type="checkbox" class="toggle-proyecto" aria-label="Ver detalles de Gestión Ágil de Proyectos MIGSO-PCUBED">
+                    <div class="cambio">+</div>
+                    <div class="foto">
+                        <img src="img/proyectos/gestion-migso.svg" alt="Diagrama de Gantt, WBS y gestión de riesgos MIGSO-PCUBED" loading="lazy">
+                    </div>
+                    <div class="info">
+                        <h4>Gestión Ágil (MIGSO-PCUBED)</h4>
+                        <div class="tech">
+                            <h5>Tecnologías utilizadas:</h5>
+                            <div class="tech-tags">
+                                <span>Project Charter</span>
+                                <span>WBS / Gantt</span>
+                                <span>Matriz de Riesgos</span>
+                                <span>KPIs</span>
+                                <span>Handover Plan</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalles-proyecto">
+                        <h4>Liderazgo de Proyecto · MIGSO-PCUBED</h4>
+                        <p class="descripcion-larga">
+                            Formulación integral de Project Charter, plan de stakeholders, WBS y cronograma Gantt bajo restricciones operativas. Optimizó la asignación de personal por niveles de productividad (A, B, C), matriz de riesgos, KPIs de calidad, presupuesto y Handover Plan entregado al comité directivo en 4 semanas.
+                        </p>
+                        <span class="proyecto-meta">Colaboración: MIGSO-PCUBED</span>
+                    </div>
+                </div>
+
+                <!-- 20. Red Logística Inteligente & Cadena de Frío -->
+                <div class="proyecto" data-category="software">
+                    <input type="checkbox" class="toggle-proyecto" aria-label="Ver detalles de Red Logística Inteligente IoT y RFID">
+                    <div class="cambio">+</div>
+                    <div class="foto">
+                        <img src="img/proyectos/logistica-iot.svg" alt="Red logística de exportación con trazabilidad IoT y RFID" loading="lazy">
+                    </div>
+                    <div class="info">
+                        <h4>Red Logística Inteligente (IoT)</h4>
+                        <div class="tech">
+                            <h5>Tecnologías utilizadas:</h5>
+                            <div class="tech-tags">
+                                <span>IoT / RFID</span>
+                                <span>Cadena de Frío</span>
+                                <span>Centro de Gravedad</span>
+                                <span>OPEX / CAPEX</span>
+                                <span>KPIs OTIF</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalles-proyecto">
+                        <h4>Red Logística &amp; Cadena de Frío</h4>
+                        <p class="descripcion-larga">
+                            Diseño de red logística de exportación agroalimentaria hacia EE. UU. (San Francisco / Miami) usando Centro de Gravedad para ubicar planta y CEDIS, modelado OPEX/CAPEX de flota refrigerada de 25 t, trazabilidad térmica en tiempo real con IoT/RFID y evaluación de KPIs (OTIF) asegurando margen mínimo del 20%.
+                        </p>
+                        <span class="proyecto-meta">Smart Logistics &amp; IoT</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="conocimientos">
             <h2 class="titulo" id="conocimientos">Habilidades tecnológicas</h2>
             <div class="contenedor">
                 <div class="contenedor-conocimientos">
                     <div class="tarjeta">
-                        <input type="checkbox" name="">
+                        <input type="checkbox" aria-label="Ver detalles de Python">
                         <div class="cambio red">+</div>
                         <div class="img">
-                            <img src="portafolio-es/img/habilidades/html.jpg" alt="">
-                        </div>
-                        <div class="detalles">
-                            <h3>HTML 5</h3>
-                            <p>
-                                Sus siglas vienen del inglés 'HyperText Markup Language'. Traducido al español 
-                                quiere decir 'Lenguaje de Marcado e HiperTexto'. Este lenguaje de marcado nos 
-                                permite crear la estructura (o cuerpo) básica de un sitio web mediante tags 
-                                (etiquetas). El número cinco (5) hace referencia a la versión en la que se 
-                                encuentra actualmente. Todos los títulos, párrafos, formularios, videos, entre 
-                                muchísimas cosas más, las tenemos gracias a este maravilloso lenguaje.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="tarjeta">
-                        <input type="checkbox" name="">
-                        <div class="cambio black">+</div>
-                        <div class="img">
-                            <img src="portafolio-es/img/habilidades/css.jpg" alt="">
-                        </div>
-                        <div class="detalles">
-                            <h3>CSS 3</h3>
-                            <p>
-                                CSS es un lenguaje de estilo. Sus siglas también tienen un significado 
-                                'Cascading StyleSheet', su traducción es 'Hojas de estilo de cascada'. 
-                                El número tres (3) hace referencia a la versión actual de dicho lenguaje. 
-                                También nos permite darle estilos al cuerpo de nuestros sitios web. Es 
-                                considerado como el maquillaje de HTML. Todo el diseño de un sitio va 
-                                directamente relacionado con este lenguaje.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="tarjeta">
-                        <input type="checkbox" name="">
-                        <div class="cambio blue">+</div>
-                        <div class="img">
-                            <img src="portafolio-es/img/habilidades/js.jpg" alt="">
-                        </div>
-                        <div class="detalles">
-                            <h3>JavaScript</h3>
-                            <p>
-                                JavaScript es un lenguaje de programación que nos permite añadir, 
-                                eliminar, aplicar animaciones o efectos a los componentes de nuestro sitio. 
-                                Es la herramienta perfecta para realizar sitios web dinámicos y muy 
-                                atractivos de la mano de CSS y HTML. Con el paso del tiempo ha evolucionado 
-                                de manera exponencial y ahora mismo es absolutamente necesario conocerlo si 
-                                quieres ser desarrollador web.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="tarjeta">
-                        <input type="checkbox" name="">
-                        <div class="cambio red">+</div>
-                        <div class="img">
-                            <img src="portafolio-es/img/habilidades/bootstrap.jpg" alt="">
-                        </div>
-                        <div class="detalles">
-                            <h3>Bootstrap</h3>
-                            <p>
-                                Es una de las estructuras de trabajo más usados en el mundo. Este framework
-                                hace mucho más sencillo el diseño y posicionamiento de los elementos con CSS.
-                                Te ahorras mucho tiempo gracias a que por defecto él trae las herramientas o 
-                                código interno para que tú no tengas que escribir nada más que clases 
-                                específicas que tiene predefinidas. Con una de estas clases de bootstrap te 
-                                podrías ahorrar cinco o más lineas de código en CSS.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="tarjeta">
-                        <input type="checkbox" name="">
-                        <div class="cambio green">+</div>
-                        <div class="img">
-                            <img src="portafolio-es/img/habilidades/ros.jpg" alt="">
-                        </div>
-                        <div class="detalles">
-                            <h3>ROS/ROS2</h3>
-                            <p>
-                            ROS (Robot Operating System) es un framework para desarrollar software de robots,
-                            proporcionando infraestructura de comunicación y herramientas en un entorno modular, 
-                            principalmente en Linux. ROS 2, su evolución, mejora la interoperabilidad, el soporte
-                            en tiempo real y la seguridad, utilizando DDS para una comunicación más robusta y ofreciendo
-                            compatibilidad multiplataforma.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="tarjeta">
-                        <input type="checkbox" name="">
-                        <div class="cambio black">+</div>
-                        <div class="img">
-                            <img src="portafolio-es/img/habilidades/linux.png" alt="">
-                        </div>
-                        <div class="detalles">
-                            <h3>Linux</h3>
-                            <p>
-                                Sistema operativo de código abierto ampliamente utilizado en entornos
-                                de desarrollo y producción. Habilidad en Linux incluye administración
-                                de sistemas, gestión de servidores, scripting en bash, configuración
-                                de redes, manejo de permisos y usuarios, y automatización de tareas. 
-                                Proficiente en la utilización de distribuciones como Ubuntu, CentOS y
-                                Debian para optimizar el rendimiento y la seguridad de sistemas informáticos.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="tarjeta">
-                        <input type="checkbox" name="">
-                        <div class="cambio red">+</div>
-                        <div class="img">
-                            <img src="portafolio-es/img/habilidades/react.jpg" alt="">
-                        </div>
-                        <div class="detalles">
-                            <h3>React JS</h3>
-                            <p>
-                                React JS es una biblioteca Javascript de código abierto diseñada para crear 
-                                interfaces de usuario con el objetivo de facilitar el desarrollo de aplicaciones 
-                                en una sola página. Es mantenido por Facebook y la comunidad de software libre. 
-                                En el proyecto hay más de mil desarrolladores libres. Intenta ayudar a los 
-                                desarrolladores a construir aplicaciones que usan datos que cambian todo el 
-                                tiempo. Su objetivo es ser sencillo, declarativo y fácil de combinar. React 
-                                sólo maneja la interfaz de usuario en una aplicación; React es la Vista en un 
-                                contexto en el que se use el patrón MVC (Modelo-Vista-Controlador).
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="tarjeta">
-                        <input type="checkbox" name="">
-                        <div class="cambio black">+</div>
-                        <div class="img">
-                            <img src="portafolio-es/img/habilidades/vue.jpg" alt="">
-                        </div>
-                        <div class="detalles">
-                            <h3>Vue JS</h3>
-                            <p>
-                                Vue JS (comúnmente conocido como Vue) es un framework de JavaScript de 
-                                código abierto para la construcción de interfaces de usuario y aplicaciones 
-                                de una sola página. Fue creado por Evan You, y es mantenido por él y por el 
-                                resto de los miembros activos del equipo central que provienen de diversas 
-                                empresas. Vue JS cuenta con una arquitectura de adaptación gradual que se 
-                                centra en la representación declarativa y la composición de componentes. La 
-                                biblioteca central se centra sólo en la capa de vista.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="tarjeta">
-                        <input type="checkbox" name="">
-                        <div class="cambio red">+</div>
-                        <div class="img">
-                            <img src="portafolio-es/img/habilidades/python.png" alt="">
+                            <img src="img/habilidades/python.png" alt="Logotipo de Python" loading="lazy">
                         </div>
                         <div class="detalles">
                             <h3>Python</h3>
                             <p>
-                                Python es un lenguaje de programación. En palabras menos técnicas, 
-                                es una herramienta que facilita la creación y manejo de programas 
-                                y aplicaciones sin necesidad de tener profundos conocimientos de programación.
-                                Cualquier persona puede usar o modificar el software de Python, además puede 
-                                hacerlo de forma gratuita. Es muy popular en diversas áreas como desarrollo web, 
-                                análisis de datos, inteligencia artificial y más.
+                                Mi lenguaje principal para inteligencia artificial, visión computacional y ciencia de datos.
+                                Desarrollo modelos de aprendizaje automático con Scikit-Learn y PyTorch, pipelines con OpenCV y YOLOv8,
+                                nodos de robótica en ROS 2 y análisis estadístico en Jupyter Notebooks. También lo utilizo para
+                                backends, sockets, automatización y comunicación serial con sistemas embebidos.
                             </p>
                         </div>
                     </div>
 
                     <div class="tarjeta">
-                        <input type="checkbox" name="">
+                        <input type="checkbox" aria-label="Ver detalles de C++">
                         <div class="cambio blue">+</div>
                         <div class="img">
-                            <img src="portafolio-es/img/habilidades/cmasmas.png" alt="">
+                            <img src="img/habilidades/cmasmas.png" alt="Logotipo de C++" loading="lazy">
                         </div>
                         <div class="detalles">
                             <h3>C++</h3>
                             <p>
-                                C++ es un lenguaje de programación. En palabras menos técnicas,
-                                es una herramienta que permite crear programas y aplicaciones complejas,
-                                especialmente cuando se requiere un alto rendimiento. Aunque tener conocimientos
-                                de programación es útil, cualquiera puede aprender y usar C++. Es un lenguaje muy 
-                                utilizado en el desarrollo de software de sistemas, juegos, aplicaciones de escritorio, 
-                                y en dispositivos embebidos. C++ es conocido por su eficiencia y control sobre los recursos 
-                                del hardware, y ha sido una piedra angular en la industria del software durante décadas.
+                                Experiencia en programación orientada a objetos, estructuras de datos avanzadas (grafos, árboles Splay,
+                                heaps y tablas hash) y análisis de complejidad Big O. Lo aplico en software de alto rendimiento,
+                                firmware para microcontroladores (ESP32 / ESP8266), interfaces Qt HMI y algoritmos de control en
+                                tiempo real donde la latencia y la memoria son críticas.
                             </p>
                         </div>
                     </div>
 
                     <div class="tarjeta">
-                        <input type="checkbox" name="">
-                        <div class="cambio orange">+</div>
+                        <input type="checkbox" aria-label="Ver detalles de ROS y ROS 2">
+                        <div class="cambio green">+</div>
                         <div class="img">
-                            <img src="portafolio-es/img/habilidades/git.png" alt="">
+                            <img src="img/habilidades/ros.jpg" alt="Logotipo de ROS y ROS 2" loading="lazy">
                         </div>
                         <div class="detalles">
-                            <h3>Git</h3>
+                            <h3>ROS / ROS 2</h3>
                             <p>
-                                Sistema de control de versiones distribuido para gestionar proyectos de software.
-                                Habilidad en Git incluye creación y gestión de repositorios, ramas y fusiones, 
-                                resolución de conflictos, y colaboración en equipo mediante plataformas como 
-                                GitHub y GitLab. Proficiente en el uso de comandos de Git para seguimiento de versiones 
-                                y flujos de trabajo eficientes.
+                                Diseño de arquitecturas distribuidas de nodos (publicación/suscripción) sobre Ubuntu y NVIDIA Jetson Nano.
+                                Implemento navegación autónoma con el stack Nav2 y slam_toolbox, fusión sensorial mediante Filtro de
+                                Kalman Extendido (encoders, LiDAR 2D y ArUco), simulación en Gazebo/RViz y control en lazo cerrado
+                                para robots móviles como Puzzlebot.
                             </p>
                         </div>
                     </div>
 
                     <div class="tarjeta">
-                        <input type="checkbox" name="">
-                        <div class="cambio orange">+</div>
+                        <input type="checkbox" aria-label="Ver detalles de Visión Artificial e IA">
+                        <div class="cambio red">+</div>
                         <div class="img">
-                            <img src="portafolio-es/img/habilidades/matlab.png" alt="">
+                            <img src="img/habilidades/vision-ai.svg" alt="Visión Artificial e Inteligencia Artificial" loading="lazy">
                         </div>
                         <div class="detalles">
-                            <h3>MatLab</h3>
+                            <h3>Visión Artificial e IA</h3>
                             <p>
-                                Entorno de programación y cálculo numérico utilizado para análisis de datos, 
-                                desarrollo de algoritmos y visualización. Habilidad en MATLAB incluye escritura 
-                                de scripts y funciones, manipulación de matrices y datos, creación de gráficos y 
-                                visualizaciones, y desarrollo de modelos matemáticos y simulaciones. Proficiente 
-                                en el uso de herramientas y toolboxes de MATLAB para aplicaciones en ingeniería, 
-                                ciencia y economía.
+                                Entrenamiento e inferencia de redes neuronales convolucionales (CNN) y detectores de objetos con YOLOv8
+                                para navegación autónoma y evasión de obstáculos. Manejo OpenCV para seguimiento visual por color,
+                                odometría y marcadores fiduciales, así como MediaPipe para control gestual de drones en tiempo real y
+                                modelos supervisados de clasificación.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta">
+                        <input type="checkbox" aria-label="Ver detalles de Sistemas Embebidos e IoT">
+                        <div class="cambio orange">+</div>
+                        <div class="img">
+                            <img src="img/habilidades/embebidos-iot.svg" alt="Sistemas Embebidos e IoT" loading="lazy">
+                        </div>
+                        <div class="detalles">
+                            <h3>Sistemas Embebidos e IoT</h3>
+                            <p>
+                                Integración de hardware y firmware en ESP32, ESP8266, Raspberry Pi y microcontroladores AVR (ATmega328
+                                en ensamblador y C con RTOS). Manejo periféricos (ADC, UART, PWM, interrupciones), protocolos MQTT y
+                                Modbus TCP/IP, orquestación con n8n, bases de datos MySQL y diseño analógico con OpAmps para sensores y
+                                bioseñales EMG.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta">
+                        <input type="checkbox" aria-label="Ver detalles de FPGA y Lógica Digital">
+                        <div class="cambio blue">+</div>
+                        <div class="img">
+                            <img src="img/habilidades/fpga-rtl.svg" alt="FPGA y Diseño Digital" loading="lazy">
+                        </div>
+                        <div class="detalles">
+                            <h3>FPGA y Diseño Digital</h3>
+                            <p>
+                                Síntesis e implementación de sistemas digitales en tarjetas FPGA Intel MAX 10 (DE10-Lite) utilizando
+                                Verilog y VHDL dentro de Intel Quartus Prime. Experiencia desarrollando bloques RTL (ALUs),
+                                soft-processors embebidos (GUMNUT), módulos UART e integración de sensores con pruebas verificadas
+                                ante ingenieros de Intel México.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta">
+                        <input type="checkbox" aria-label="Ver detalles de MATLAB">
+                        <div class="cambio orange">+</div>
+                        <div class="img">
+                            <img src="img/habilidades/matlab.png" alt="Logotipo de MATLAB" loading="lazy">
+                        </div>
+                        <div class="detalles">
+                            <h3>MATLAB</h3>
+                            <p>
+                                Procesamiento digital de señales (DSP), transformada rápida de Fourier (FFT), densidad espectral de
+                                potencia (PSD) y análisis estadístico de audio. También lo uso para modelado de sistemas dinámicos,
+                                sintonización de controladores PID y control difuso (Tsukamoto), así como análisis numérico y
+                                simulaciones de ingeniería.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta">
+                        <input type="checkbox" aria-label="Ver detalles de Linux y Redes">
+                        <div class="cambio black">+</div>
+                        <div class="img">
+                            <img src="img/habilidades/linux.png" alt="Logotipo de Linux" loading="lazy">
+                        </div>
+                        <div class="detalles">
+                            <h3>Linux y Redes</h3>
+                            <p>
+                                Trabajo diario en entornos Ubuntu y Debian para robótica, servidores locales, Raspberry Pi y Jetson Nano,
+                                automatizando flujos con scripts Bash, manejo de permisos y servicios dedicados. En redes corporativas,
+                                diseño topologías WAN/LAN en Cisco con IPv4/IPv6 dual-stack, VLANs, NAT/PAT, ruteo dinámico y
+                                seguridad con ACLs.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta">
+                        <input type="checkbox" aria-label="Ver detalles de Git y Metodologías Ágiles">
+                        <div class="cambio orange">+</div>
+                        <div class="img">
+                            <img src="img/habilidades/git.png" alt="Logotipo de Git" loading="lazy">
+                        </div>
+                        <div class="detalles">
+                            <h3>Git y Metodologías Ágiles</h3>
+                            <p>
+                                Control de versiones distribuido en GitHub y GitLab para proyectos de software y robótica: gestión de
+                                ramas, merges y resolución de conflictos. En gestión técnica aplico Scrum, Kanban, Project Charter,
+                                WBS, diagramas de Gantt, matrices de riesgo y KPIs de entrega para coordinar equipos multidisciplinarios.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta">
+                        <input type="checkbox" aria-label="Ver detalles de JavaScript">
+                        <div class="cambio blue">+</div>
+                        <div class="img">
+                            <img src="img/habilidades/js.jpg" alt="Logotipo de JavaScript" loading="lazy">
+                        </div>
+                        <div class="detalles">
+                            <h3>JavaScript</h3>
+                            <p>
+                                Desarrollo de interfaces interactivas conectadas a backends en Python y sistemas embebidos sobre Linux.
+                                Consumo de APIs REST, manipulación dinámica del DOM, dashboards de monitoreo IoT en tiempo real y
+                                visualización de datos para aplicaciones web accesibles y responsivas.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta">
+                        <input type="checkbox" aria-label="Ver detalles de React JS">
+                        <div class="cambio red">+</div>
+                        <div class="img">
+                            <img src="img/habilidades/react.jpg" alt="Logotipo de React JS" loading="lazy">
+                        </div>
+                        <div class="detalles">
+                            <h3>React JS</h3>
+                            <p>
+                                Construcción de aplicaciones web modulares basadas en componentes reutilizables, manejo de estado e
+                                integración con APIs para paneles de control, portales informativos y visualización de telemetría o
+                                resultados analíticos con experiencia de usuario fluida.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta">
+                        <input type="checkbox" aria-label="Ver detalles de HTML 5 y CSS 3">
+                        <div class="cambio black">+</div>
+                        <div class="img">
+                            <img src="img/habilidades/html.jpg" alt="Logotipo de HTML 5 y CSS 3" loading="lazy">
+                        </div>
+                        <div class="detalles">
+                            <h3>HTML 5 / CSS 3 / Sass</h3>
+                            <p>
+                                Maquetación semántica accesible, arquitectura modular de estilos con Sass, CSS Grid y Flexbox para crear
+                                interfaces limpias, responsivas y mantenibles tanto en aplicaciones web de escritorio como en kioscos
+                                interactivos y dashboards de monitoreo.
                             </p>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
+        </section>
 
         <section class="certificados">
             <h2 class="titulo" id="certificados">Certificados obtenidos</h2>
             <div class="contenedor contenedor-certificados">
-                <a href="portafolio-es/img/certificados/nvidia.jpg" data-lightbox="certificado" data-title="Certificado Deep Learning - Nvidia"><img
-                    src="portafolio-es/img/certificados/nvidia.jpg" alt=""></a>
+                <a href="img/certificados/nvidia.jpg" data-lightbox="certificado" data-title="Certificado Deep Learning - NVIDIA">
+                    <img src="img/certificados/nvidia.jpg" alt="Certificado Deep Learning otorgado por NVIDIA" loading="lazy">
+                </a>
 
-                <a href="portafolio-es/img/certificados/dignidad.jpg" data-lightbox="certificado" data-title="Certificado Dignidad Humana - Tecnologico de Monterrey"><img
-                    src="portafolio-es/img/certificados/dignidad.jpg" alt=""></a>
+                <a href="img/certificados/dignidad.jpg" data-lightbox="certificado" data-title="Certificado Dignidad Humana - Tecnológico de Monterrey">
+                    <img src="img/certificados/dignidad.jpg" alt="Certificado Dignidad Humana otorgado por el Tecnológico de Monterrey" loading="lazy">
+                </a>
 
-                <a href="portafolio-es/img/certificados/cisco.jpg" data-lightbox="certificado" data-title="Certificado Introducción a Packet Tracer - Cisco"><img
-                    src="portafolio-es/img/certificados/cisco.jpg" alt=""></a>
+                <a href="img/certificados/cisco.jpg" data-lightbox="certificado" data-title="Certificado Introducción a Packet Tracer - Cisco">
+                    <img src="img/certificados/cisco.jpg" alt="Certificado Introducción a Packet Tracer otorgado por Cisco" loading="lazy">
+                </a>
 
-                <a href="portafolio-es/img/certificados/expoing.jpg" data-lightbox="certificado" data-title="Constancia Ganador ExpoIngenierías 2023 - Tecnológico de Monterrey"><img
-                    src="portafolio-es/img/certificados/expoing.jpg" alt=""></a>
+                <a href="img/certificados/expoing.jpg" data-lightbox="certificado" data-title="Primer Lugar Departamento de Computación - Expo Ingenierías 2023 (Tecnológico de Monterrey)">
+                    <img src="img/certificados/expoing.jpg" alt="Diploma Primer Lugar Expo Ingenierías 2023 Tecnológico de Monterrey" loading="lazy">
+                </a>
 
-                <a href="portafolio-es/img/certificados/vortex.jpg" data-lightbox="certificado" data-title="Constancia Ganador ExpoIngenierías 2023 - Tecnológico de Monterrey"><img
-                    src="portafolio-es/img/certificados/vortex.jpg" alt=""></a>
-
+                <a href="img/certificados/vortex.jpg" data-lightbox="certificado" data-title="Ganador REC Foundation Online Challenges 2024 - Equipo ITSMQ">
+                    <img src="img/certificados/vortex.jpg" alt="Certificado ganador REC Foundation Online Challenges 2024 equipo ITSMQ" loading="lazy">
+                </a>
+            </div>
         </section>
     </main>
 
     <footer class="footer">
         <div class="contenedor">
-            <div class="redes-sociales" id="contacto">
-                <a href="https://www.linkedin.com/in/fabian-erubiel-rojas-yanez/" target="_blank" class="social linkedin"
-                    title="Linkedin"><i class="fab fa-linkedin-in"></i></a>
-                <a href="https://fabianroya.github.io/MiPortafolio/" target="_blank" class="social twitter" title="Twitter"><i
-                        class="fab fa-google"></i></a>
-                <a href="https://github.com/FabianRoYa" target="_blank" class="social github" title="GitHub"><i
-                        class="fab fa-github"></i></a>
+            <div class="contacto-info" id="contacto">
+                <h2 class="contacto-titulo">Contacto y disponibilidad</h2>
+                <p class="disponibilidad">
+                    <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                    Querétaro, México · Disponible para tiempo completo, proyectos y reubicación
+                </p>
+                <a href="mailto:soy_yanez@outlook.com" class="correo-directo">soy_yanez@outlook.com</a>
+            </div>
+            <div class="redes-sociales">
+                <a href="https://www.linkedin.com/in/fabian-erubiel-rojas-yanez/" target="_blank" rel="noopener noreferrer" class="social linkedin" title="LinkedIn" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="mailto:soy_yanez@outlook.com" class="social email" title="Enviar correo" aria-label="Enviar correo a soy_yanez@outlook.com">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="https://github.com/FabianRoYa" target="_blank" rel="noopener noreferrer" class="social github" title="GitHub" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
             </div>
         </div>
-        <p class="autor">Fabián Erubiel Rojas Yañez - 2024</p>
+        <p class="autor">Fabián Erubiel Rojas Yañez - 2026</p>
         <span><i class="boton-arriba fa fa-chevron-up" id="boton-arriba" aria-hidden="true"></i></span>
     </footer>
 
-    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script src="portafolio-es/js/main.js"></script>
-    <script src="portafolio-es/js/lightbox-plus-jquery.min.js"></script>
-    <script src="portafolio-es/js/t.min.js"></script>
+    <script src="js/lightbox-plus-jquery.min.js"></script>
+    <script src="js/t.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/baffle@0.3.6/dist/baffle.min.js"></script>
+    <script src="js/main.js"></script>
 </body>
 
 </html>
